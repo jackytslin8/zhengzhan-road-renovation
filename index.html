@@ -230,39 +230,41 @@
 
     <!-- 泥作 -->
     <div class="vendor-panel active" id="tab-masonry">
-      <div class="sum-line"><span>🧱 泥作（彭瑞良）</span><span>估價 <b>$374,950</b> · 已付 <b style="color:#27ae60">$400,000</b> · <b style="color:#27ae60">超付 $25,050</b></span></div>
+      <div class="sum-line"><span>🧱 泥作（彭瑞良）</span><span>估價 <b>$826,000</b> · 已付 <b style="color:#27ae60">$650,000</b> · <b style="color:#e67e22">待付 $176,000</b></span></div>
       <div class="est-grid">
         <div class="est-card" style="border-color:#68d391; background:#f0fff4;">
-          <div class="tag done">✅ 四期付清 $400,000</div>
+          <div class="tag done">✅ 已付 $650,000</div>
           <div class="name">泥作工程（113/11/19 估價）</div>
-          <div class="desc">一樓浴室、四樓牆壁貼磚、砌磚浴室牆、前後屋頂地板等 8 項</div>
-          <div class="amount" style="color:#27ae60;">$374,950</div>
-          <div class="meta">已付五期（2025/4、2025/9、2026/6、2026/10、2026/12）共 $650,000 · 待付 $26,120</div>
+          <div class="desc">一樓＋四樓廁所、一、三、四樓地板、二、三樓浴室貼磚地板、化糞池工資</div>
+          <div class="amount" style="color:#27ae60;">$826,000</div>
+          <div class="meta">已付五期（2025/4、2025/9、2026/6、2026/10、2026/12）共 $650,000 · 待付 $176,000</div>
         </div>
       </div>
       <button class="details-toggle" onclick="toggleDetails('masonry')">📋 展開/收起 泥作完整明細</button>
       <div class="details-content" id="masonry">
         <div class="detail-block">
-          <div class="detail-block-title">📋 工程明細（$374,950 未稅）</div>
+          <div class="detail-block-title">📋 工程明細（$826,000 未稅）</div>
           <table class="detail">
             <tr><th>#</th><th>項目</th><th>數量</th><th>單價</th><th>金額</th></tr>
             <tr><td>1</td><td>一樓＋四樓廁所</td><td>一式</td><td>—</td><td>$239,750</td></tr>
             <tr><td>2</td><td>一、三、四樓地板</td><td>一式</td><td>—</td><td>$206,550</td></tr>
             <tr><td>3</td><td>二、三樓浴室貼磚、地板</td><td>一式</td><td>—</td><td>$178,200</td></tr>
-            <tr><td>4</td><td>化糞池工資</td><td>一式</td><td>—</td><td>$51,620</td></tr>
-            <tr class="total"><td colspan="4">合計（未稅）</td><td>$675,220</td></tr>
+            <tr><td>4</td><td>化糞池工資</td><td>一式</td><td>—</td><td>$50,720</td></tr>
+            <tr class="total"><td colspan="4">合計（未稅）</td><td>$826,000</td></tr>
           </table>
         </div>
         <div class="detail-block">
-          <div class="detail-block-title">💰 付款記錄（四期各 $100,000）</div>
+          <div class="detail-block-title">💰 付款記錄</div>
           <table class="detail">
             <tr><th>日期</th><th>期別</th><th>金額</th><th>備註</th></tr>
             <tr><td>2025/04/11</td><td>第一期</td><td>$100,000</td><td>前期款</td></tr>
             <tr><td>2025/09/02</td><td>第二期</td><td>$100,000</td><td>第二期款</td></tr>
-            <tr><td>2026/05/12</td><td>第三期</td><td>$100,000</td><td>第三期款</td></tr>
+            <tr><td>2026/06/06</td><td>追加工程</td><td>$150,000</td><td>頂樓防水追加工程</td></tr>
+            <tr><td>2026/10/04</td><td>追加工程款</td><td>$200,000</td><td>追加工程款</td></tr>
             <tr><td>2026/12/01</td><td>第四期</td><td>$100,000</td><td>第四期款</td></tr>
-            <tr class="total"><td colspan="2">已付合計</td><td>$400,000</td><td>超付 $25,050</td></tr>
+            <tr class="total"><td colspan="2">已付合計</td><td>$650,000</td><td>待付 $176,000</td></tr>
           </table>
+          <p style="font-size:13px; color:#718096; margin-top:8px;">✅ 還需付款 $176,000。</p>
         </div>
       </div>
       <a class="open-btn" href="彭瑞良泥作估價單.html" target="_blank">📄 開啟完整估價單 ↗</a>
@@ -560,7 +562,7 @@ new Chart(document.getElementById('chartBar'), {
   data: {
     labels: ['泥作\n(彭瑞良)', '鐵工\n(邱創貴)', '水電\n(賴維權)', '鋁門窗', '水電\n(李安煥)', '打石\n(李育堂)', '小舅\n(陳德金)'],
     datasets: [
-      { label: '已付款', data: [550000, 550000, 350000, 200000, 113000, 120000, 33000], backgroundColor: '#48bb78', borderRadius: 6 },
+      { label: '已付款', data: [650000, 550000, 350000, 200000, 113000, 120000, 33000], backgroundColor: '#48bb78', borderRadius: 6 },
       { label: '待付款', data: [176000, 15400, 53500, 98190, 0, 0, 0], backgroundColor: '#f6ad55', borderRadius: 6 }
     ]
   },
