@@ -165,57 +165,6 @@
     </div>
   </div>
 
-  <!-- Chart 1: 費用占比 -->
-  <div class="section">
-    <h2>📊 工程費用占比</h2>
-    <div class="chart-half">
-      <div class="chart-wrap"><canvas id="chartPie"></canvas></div>
-      <div>
-        <div class="progress-item">
-          <div class="top"><span class="name">🔩 鐵工（邱創貴）</span><span class="amt">$565,400</span></div>
-          <div class="bar-bg"><div class="bar-paid" style="width:97.3%"></div><div class="bar-pending" style="width:2.7%"></div></div>
-          <div class="pct">已付 $750,000（97.3%）· 尾款 $15,400（餘款於鐵門處理後支付）</div>
-        </div>
-        <div class="progress-item">
-          <div class="top"><span class="name">🧱 泥作（彭瑞良）</span><span class="amt">$374,950</span></div>
-          <div class="bar-bg"><div class="bar-pending" style="width:3.9%"></div><div class="bar-paid" style="width:96.1%"></div></div></div>
-          <div class="pct">已付 $400,000（四期各 $100,000）· 超付 $25,050</div>
-        </div>
-        <div class="progress-item">
-          <div class="top"><span class="name">🔌 水電（賴維權）</span><span class="amt">$403,500</span></div>
-          <div class="bar-bg"><div class="bar-paid" style="width:86.7%"></div><div class="bar-pending" style="width:13.3%"></div></div>
-          <div class="pct">已付 $350,000（86.7%）· 待付 $53,500</div>
-        </div>
-        <div class="progress-item">
-          <div class="top"><span class="name">🪟 鋁門窗</span><span class="amt">$298,190</span></div>
-          <div class="bar-bg"><div class="bar-paid" style="width:67.1%"></div><div class="bar-pending" style="width:32.9%"></div></div>
-          <div class="pct">已付 $200,000（67.1%）· 待付 $98,190</div>
-        </div>
-        <div class="progress-item">
-          <div class="top"><span class="name">💡 水電（李安煥）</span><span class="amt">$113,000</span></div>
-          <div class="bar-bg"><div class="bar-pending" style="width:3.9%"></div><div class="bar-paid" style="width:96.1%"></div></div></div>
-          <div class="pct">✅ 已結清</div>
-        </div>
-        <div class="progress-item">
-          <div class="top"><span class="name">⛏️ 打石（李育堂）</span><span class="amt">$120,000</span></div>
-          <div class="bar-bg"><div class="bar-pending" style="width:3.9%"></div><div class="bar-paid" style="width:96.1%"></div></div></div>
-          <div class="pct">✅ 已結清（113/8/19 付 $50,000 ＋ 11/13 結清 $70,000）</div>
-        </div>
-        <div class="progress-item">
-          <div class="top"><span class="name">👷 小舅（陳德金）</span><span class="amt">$33,000</span></div>
-          <div class="bar-bg"><div class="bar-pending" style="width:3.9%"></div><div class="bar-paid" style="width:96.1%"></div></div></div>
-          <div class="pct">✅ 已結清（2024/12/29 現金付清）</div>
-        </div>
-      </div>
-    </div>
-  </div>
-
-  <!-- Chart 2: 付款進度 -->
-  <div class="section">
-    <h2>💰 各廠商付款進度</h2>
-    <div class="chart-wrap"><canvas id="chartBar"></canvas></div>
-  </div>
-
   <!-- 廠商估價明細分頁 -->
   <div class="section">
     <h2>📑 各廠商估價明細</h2>
@@ -500,18 +449,34 @@
     <div class="chart-wrap"><canvas id="chartLine"></canvas></div>
   </div>
 
-  <!-- 待付提醒 -->
-  <div class="alert warn">
-    <div class="alert-icon">⚠️</div>
-    <div class="alert-text">
-      <strong>待付淨額 $43,210</strong> — 鐵工尾款 $15,400（餘款於鐵門處理後支付）＋水電(賴) $53,500＋鋁門窗 $98,190。
-      泥作已付 $650,000 ／ 估價 $826,000，還需付 $26,120。
+  
+  <!-- 付款时间轴 -->
+  <div class="section">
+    <h2>📅 付款时间轴</h2>
+    <div class="timeline">
+      <div class="tl-item"><div class="tl-date">2024/08/17</div><div class="tl-content"><strong>李育堂（打石）</strong> · 现金 <span class="tl-amt">$30,000</span></div></div>
+      <div class="tl-item"><div class="tl-date">2024/12/29</div><div class="tl-content"><strong>陈德金（小舅）</strong> · 现金 <span class="tl-amt">$33,000</span> ✓ 结清</div></div>
+      <div class="tl-item"><div class="tl-date">2025/04/11</div><div class="tl-content"><strong>彭瑞良（泥作）</strong> · 转账 <span class="tl-amt">$100,000</span> 第一期</div></div>
+      <div class="tl-item"><div class="tl-date">2025/06/27</div><div class="tl-content"><strong>李育堂（打石）</strong> · 现金 <span class="tl-amt">$20,000</span>（打石累计 $50,000）</div></div>
+      <div class="tl-item"><div class="tl-date">2025/09/02</div><div class="tl-content"><strong>彭瑞良（泥作）</strong> · 转账 <span class="tl-amt">$100,000</span> 第二期</div></div>
+      <div class="tl-item"><div class="tl-date">2026/01/14</div><div class="tl-content"><strong>李安焕（水电）</strong> · 现金 <span class="tl-amt">$113,000</span> ✓ 结清</div></div>
+      <div class="tl-item"><div class="tl-date">2026/05/01</div><div class="tl-content"><strong>赖维权（水电）</strong> · 转账 <span class="tl-amt">$200,000</span> 第一期</div></div>
+      <div class="tl-item"><div class="tl-date">2026/05/26</div><div class="tl-content"><strong>铝门窗</strong> · 转账 <span class="tl-amt">$100,000</span> 第一期</div></div>
+      <div class="tl-item"><div class="tl-date">2026/06/06</div><div class="tl-content"><strong>彭瑞良（泥作）</strong> · 转账 <span class="tl-amt">$150,000</span> 顶楼防水追加工程（已付清）</div></div>
+      <div class="tl-item"><div class="tl-date">2026/06/30</div><div class="tl-content"><strong>铝门窗</strong> · 转账 <span class="tl-amt">$100,000</span> 材料款</div></div>
+      <div class="tl-item"><div class="tl-date">2026/08/07</div><div class="tl-content"><strong>赖维权（水电）</strong> · 转账 <span class="tl-amt">$150,000</span> 第二期</div></div>
+      <div class="tl-item"><div class="tl-date">2026/08/12</div><div class="tl-content"><strong>邱创贵（铁工）</strong> · 转账 <span class="tl-amt">$200,000</span> 头期款</div></div>
+      <div class="tl-item"><div class="tl-date">2026/09/27</div><div class="tl-content"><strong>邱创贵（铁工）</strong> · 转账 <span class="tl-amt">$100,000</span> 外墙鹰架头期款</div></div>
+      <div class="tl-item"><div class="tl-date">2026/10/04</div><div class="tl-content"><strong>彭瑞良（泥作）</strong> · 转账 <span class="tl-amt">$200,000</span> 追加工程款</div></div>
+      <div class="tl-item"><div class="tl-date">2026/11/13</div><div class="tl-content"><strong>李育堂（打石）</strong> · 转账 <span class="tl-amt">$70,000</span> ✓ 结清</div></div>
+      <div class="tl-item"><div class="tl-date">2026/11/25</div><div class="tl-content"><strong>邱创贵（铁工）</strong> · 转账 <span class="tl-amt">$200,000</span> 16 窗加包铁皮</div></div>
+      <div class="tl-item"><div class="tl-date">2026/12/01</div><div class="tl-content"><strong>彭瑞良（泥作）</strong> · 转账 <span class="tl-amt">$100,000</span> 第四期</div></div>
+      <div class="tl-item"><div class="tl-date">2026/12/01</div><div class="tl-content"><strong>邱创贵（铁工）</strong> · 转账 <span class="tl-amt">$50,000</span></div></div>
     </div>
   </div>
-
-  <div class="footer">
+<div class="footer">
     正展路22號修繕工程 · 資料來源：各廠商估價單 · 最後更新 2026/12/01<br>
-    📋 付款 19 筆（$2,316,000）· 待付 $193,090
+    📋 付款 19 筆（$2,316,000）· 待付 $135,090
   </div>
 </div>
 
