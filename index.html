@@ -133,7 +133,7 @@
   <!-- Header -->
   <div class="header">
     <h1>🏠 正展路22號 修繕報告</h1>
-    <div class="date">最後更新：2026/12/01（鐵工 $50,000、泥作 $100,000；全案已付 $1,766,000）</div>
+    <div class="date">最後更新：2026/12/01（鐵工 $50,000、泥作 $100,000；全案已付 $1,916,000）</div>
     <div class="badge">📋 泥作/鐵工/水電/鋁門窗/打石 明細分頁檢視</div>
   </div>
 
@@ -142,19 +142,19 @@
     <div class="card blue">
       <div class="icon">🏗️</div>
       <div class="label">工程總價</div>
-      <div class="value">$1,908,040</div>
+      <div class="value">$2,058,040</div>
       <div class="sub">7 項工程：泥作＋鐵工＋水電（賴）＋鋁門窗＋水電（李）＋打石＋小舅</div>
     </div>
     <div class="card green">
       <div class="icon">✅</div>
       <div class="label">已付款</div>
-      <div class="value">$1,766,000</div>
+      <div class="value">$1,916,000</div>
       <div class="sub">17 筆付款（含 12/01 轉帳 $150,000）</div>
     </div>
     <div class="card orange">
       <div class="icon">⏳</div>
       <div class="label">待付款</div>
-      <div class="value">$142,040</div>
+      <div class="value">$167,090</div>
       <div class="sub">鐵工 $15,400＋水電(賴) $53,500＋鋁門窗 $98,190</div>
     </div>
     <div class="card green">
@@ -481,6 +481,7 @@
       <div class="tl-item"><div class="tl-date">2026/01/14</div><div class="tl-content"><strong>李安煥（水電）</strong> · 現金 <span class="tl-amt">$113,000</span> ✓ 結清</div></div>
       <div class="tl-item"><div class="tl-date">2026/05/01</div><div class="tl-content"><strong>賴維權（水電）</strong> · 轉帳 <span class="tl-amt">$200,000</span> 第一期</div></div>
       <div class="tl-item"><div class="tl-date">2026/05/12</div><div class="tl-content"><strong>彭瑞良（泥作）</strong> · 轉帳 <span class="tl-amt">$100,000</span> 第三期</div></div>
+      <div class="tl-item"><div class="tl-date">2026/06/06</div><div class="tl-content"><strong>彭瑞良（泥作）</strong> · 轉帳 <span class="tl-amt">$150,000</span> 頂樓防水追加工程（已付清）</div></div>
       <div class="tl-item"><div class="tl-date">2026/05/26</div><div class="tl-content"><strong>鋁門窗</strong> · 轉帳 <span class="tl-amt">$100,000</span> 第一期</div></div>
       <div class="tl-item"><div class="tl-date">2026/06/30</div><div class="tl-content"><strong>鋁門窗</strong> · 轉帳 <span class="tl-amt">$100,000</span> 材料款</div></div>
       <div class="tl-item"><div class="tl-date">2026/08/07</div><div class="tl-content"><strong>賴維權（水電）</strong> · 轉帳 <span class="tl-amt">$150,000</span> 第二期</div></div>
@@ -503,14 +504,14 @@
   <div class="alert warn">
     <div class="alert-icon">⚠️</div>
     <div class="alert-text">
-      <strong>待付淨額 $142,040</strong> — 鐵工尾款 $15,400（餘款於鐵門處理後支付）＋水電(賴) $53,500＋鋁門窗 $98,190。
+      <strong>待付淨額 $167,090</strong> — 鐵工尾款 $15,400（餘款於鐵門處理後支付）＋水電(賴) $53,500＋鋁門窗 $98,190。
       泥作已超付 $25,050（已付 $400,000 ＞ 估價 $374,950）。
     </div>
   </div>
 
   <div class="footer">
     正展路22號修繕工程 · 資料來源：各廠商估價單 · 最後更新 2026/12/01<br>
-    📋 付款 17 筆（$1,766,000）· 待付 $142,040
+    📋 付款 17 筆（$1,916,000）· 待付 $167,090
   </div>
 </div>
 
@@ -531,9 +532,9 @@ function toggleDetails(id) {
 new Chart(document.getElementById('chartPie'), {
   type: 'doughnut',
   data: {
-    labels: ['泥作 $374,950', '鐵工 $565,400', '水電(賴) $403,500', '鋁門窗 $298,190', '打石 $120,000', '水電(李) $113,000', '小舅 $33,000'],
+    labels: ['泥作 $524,950', '鐵工 $565,400', '水電(賴) $403,500', '鋁門窗 $298,190', '打石 $120,000', '水電(李) $113,000', '小舅 $33,000'],
     datasets: [{
-      data: [374950, 565400, 403500, 298190, 120000, 113000, 33000],
+      data: [550000,550000,350000,200000,113000,120000,33000],
       backgroundColor: ['#5b8def', '#f2994a', '#27ae60', '#9b59b6', '#e67e22', '#1abc9c', '#a0aec0'],
       borderWidth: 3, borderColor: '#fff', hoverOffset: 8
     }]
