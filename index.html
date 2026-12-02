@@ -477,14 +477,14 @@ function toggleDetails(id) {
   document.getElementById(id).classList.toggle('show');
 }
 
-// Chart 1: 費用占比 (doughnut)
+// Chart 1: 各工程待付款 (doughnut)
 new Chart(document.getElementById('chartPie'), {
   type: 'doughnut',
   data: {
-    labels: ['泥作 $524,950', '鐵工 $565,400', '水電(賴) $403,500', '鋁門窗 $298,190', '打石 $120,000', '水電(李) $113,000', '小舅 $33,000'],
+    labels: ['泥作 $176,000', '鋁門窗 $98,190', '水電(賴) $53,500', '鐵工 $15,400'],
     datasets: [{
-      data: [826000,565400,403500,298190,120000,113000,33000],
-      backgroundColor: ['#5b8def', '#f2994a', '#27ae60', '#9b59b6', '#e67e22', '#1abc9c', '#a0aec0'],
+      data: [176000,98190,53500,15400],
+      backgroundColor: ['#e67e22', '#9b59b6', '#27ae60', '#f2994a'],
       borderWidth: 3, borderColor: '#fff', hoverOffset: 8
     }]
   },
