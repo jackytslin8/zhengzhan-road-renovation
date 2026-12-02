@@ -13,8 +13,6 @@
     color: #2c3e50; min-height: 100vh; padding: 20px;
   }
   .container { max-width: 900px; margin: 0 auto; }
-
-  /* Header */
   .header { text-align: center; padding: 30px 20px 20px; }
   .header h1 { font-size: 28px; color: #1a365d; margin-bottom: 8px; }
   .header .date { color: #718096; font-size: 14px; }
@@ -23,8 +21,6 @@
     border-radius: 20px; padding: 4px 16px; font-size: 13px; margin-top: 10px;
     border: 1px solid #bee3f8;
   }
-
-  /* Summary Cards */
   .summary-grid {
     display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
     gap: 16px; margin: 24px 0;
@@ -41,10 +37,6 @@
   .card.blue .value { color: #2b6cb0; }
   .card.green .value { color: #27ae60; }
   .card.orange .value { color: #e67e22; }
-  .card.red .value { color: #e74c3c; }
-  .card.purple .value { color: #805ad5; }
-
-  /* Section */
   .section {
     background: #fff; border-radius: 16px; padding: 24px;
     margin: 20px 0; box-shadow: 0 4px 12px rgba(0,0,0,0.06);
@@ -55,8 +47,6 @@
   }
   .chart-wrap { position: relative; width: 100%; }
   .chart-half { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
-
-  /* Progress bars */
   .progress-item { margin-bottom: 18px; }
   .progress-item .top { display: flex; justify-content: space-between; margin-bottom: 6px; font-size: 14px; }
   .progress-item .top .name { font-weight: 600; }
@@ -66,25 +56,16 @@
   .bar-pending { background: linear-gradient(90deg, #f6ad55, #ed8936); height: 100%; border-radius: 0 12px 12px 0; transition: width 0.8s ease; }
   .bar-done { background: linear-gradient(90deg, #68d391, #48bb78); }
   .pct { font-size: 12px; color: #718096; margin-top: 2px; }
-
-  /* Estimate cards */
   .est-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 14px; }
-  .est-card {
-    border-radius: 12px; padding: 16px; border: 2px solid #e2e8f0;
-    transition: all 0.2s;
-  }
+  .est-card { border-radius: 12px; padding: 16px; border: 2px solid #e2e8f0; transition: all 0.2s; }
   .est-card:hover { border-color: #4299e1; transform: translateY(-2px); }
-  .est-card .tag {
-    display: inline-block; font-size: 11px; border-radius: 10px;
-    padding: 2px 10px; margin-bottom: 8px; font-weight: 600;
-  }
-    .est-card .tag.partial { background: #e6fffa; color: #319795; }
+  .est-card .tag { display: inline-block; font-size: 11px; border-radius: 10px; padding: 2px 10px; margin-bottom: 8px; font-weight: 600; }
+  .est-card .tag.partial { background: #e6fffa; color: #319795; }
+  .est-card .tag.done { background: #f0fff4; color: #276749; }
   .est-card .name { font-weight: 700; font-size: 15px; margin-bottom: 4px; }
   .est-card .desc { font-size: 12px; color: #718096; margin-bottom: 8px; line-height: 1.5; }
   .est-card .amount { font-size: 20px; font-weight: 800; }
   .est-card .meta { font-size: 11px; color: #a0aec0; margin-top: 4px; }
-
-  /* Timeline */
   .timeline { position: relative; padding-left: 24px; }
   .timeline::before { content: ''; position: absolute; left: 8px; top: 0; bottom: 0; width: 2px; background: #e2e8f0; }
   .tl-item { position: relative; margin-bottom: 14px; }
@@ -97,18 +78,11 @@
   .tl-item .tl-content { font-size: 14px; }
   .tl-item .tl-content strong { color: #2c3e50; }
   .tl-item .tl-amt { font-weight: 700; color: #38a169; }
-
-  /* Alert */
-  .alert {
-    border-radius: 12px; padding: 16px 20px; margin: 20px 0;
-    display: flex; align-items: flex-start; gap: 12px;
-  }
+  .alert { border-radius: 12px; padding: 16px 20px; margin: 20px 0; display: flex; align-items: flex-start; gap: 12px; }
   .alert.warn { background: #fffaf0; border: 1px solid #feecd2; }
-  .alert.info { background: #ebf8ff; border: 1px solid #bee3f8; }
+  .alert.ok { background: #f0fff4; border: 1px solid #c6f6d5; }
   .alert .alert-icon { font-size: 20px; }
   .alert .alert-text { font-size: 14px; line-height: 1.6; }
-
-  /* Detail table (collapsible) */
   .details-toggle {
     background: #edf2f7; border: none; border-radius: 8px; padding: 8px 16px;
     font-size: 13px; color: #4a5568; cursor: pointer; margin-top: 12px;
@@ -121,9 +95,6 @@
   table.detail th { background: #f7fafc; padding: 8px; text-align: left; color: #4a5568; border-bottom: 2px solid #e2e8f0; }
   table.detail td { padding: 8px; border-bottom: 1px solid #edf2f7; }
   table.detail tr.total td { font-weight: 800; background: #f7fafc; }
-
-
-  /* Vendor tabs */
   .vendor-tabs { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 16px; }
   .vendor-tab {
     padding: 8px 18px; border-radius: 20px; border: 2px solid #e2e8f0;
@@ -145,14 +116,10 @@
     border-radius: 8px; padding: 6px 14px; font-size: 13px; font-weight: 600; margin-top: 10px;
   }
   .vendor-panel .open-btn:hover { background: #2c5282; }
-
   .detail-block { margin-bottom: 14px; }
   .detail-block-title { font-weight: 700; font-size: 13px; color: #2b6cb0; background: #ebf8ff; border-radius: 8px 8px 0 0; padding: 8px 12px; border-bottom: 2px solid #bee3f8; }
   .detail-block table.detail { border: 1px solid #e2e8f0; border-top: none; }
-
-  /* Footer */
   .footer { text-align: center; color: #a0aec0; font-size: 12px; padding: 24px 0; }
-
   @media (max-width: 600px) {
     .chart-half { grid-template-columns: 1fr; }
     .header h1 { font-size: 22px; }
@@ -166,8 +133,8 @@
   <!-- Header -->
   <div class="header">
     <h1>🏠 正展路22號 修繕報告</h1>
-    <div class="date">最後更新：2026/12/01（12/01 鐵工$50,000、泥作$100,000，全案已付款 $2,036,200）</div>
-    <div class="badge">📋 泥作/鐵工/水電/鋁門窗 明細可分頁檢視</div>
+    <div class="date">最後更新：2026/12/01（鐵工 $50,000、泥作 $100,000；全案已付 $1,766,000）</div>
+    <div class="badge">📋 泥作/鐵工/水電/鋁門窗/打石 明細分頁檢視</div>
   </div>
 
   <!-- Summary Cards -->
@@ -175,41 +142,26 @@
     <div class="card blue">
       <div class="icon">🏗️</div>
       <div class="label">工程總價</div>
-      <div class="value">$2,370,110</div>
-      <div class="sub">含 7 大工程 + 天然氣復歸 $8,000 + 窗戶包鐵皮 $39,200 + 打石工資 $120,000 + 第2顆電錶 $12,000</div>
+      <div class="value">$1,908,040</div>
+      <div class="sub">7 項工程：泥作＋鐵工＋水電（賴）＋鋁門窗＋水電（李）＋打石＋小舅</div>
     </div>
     <div class="card green">
       <div class="icon">✅</div>
       <div class="label">已付款</div>
-      <div class="value">$2,036,200</div>
-      <div class="sub">含鷹架頭期款 + 天然氣復歸 $8,000（10/20 付訖）+ 第2顆電錶 $12,000（11/11）+ 打石結清 $70,000（11/13）</div>
+      <div class="value">$1,766,000</div>
+      <div class="sub">17 筆付款（含 12/01 轉帳 $150,000）</div>
     </div>
     <div class="card orange">
       <div class="icon">⏳</div>
       <div class="label">待付款</div>
-      <div class="value">$426,110</div>
-      <div class="sub">不含鷹架、小門窗（待報價）；含窗戶包鐵皮 $39,200（打石已於 11/13 結清）</div>
+      <div class="value">$142,040</div>
+      <div class="sub">鐵工 $15,400＋水電(賴) $53,500＋鋁門窗 $98,190</div>
     </div>
-    <div class="card red">
-      <div class="icon">🌀</div>
-      <div class="label">天然氣復歸</div>
-      <div class="value">$8,000</div>
-      <div class="sub">2026/10/20 賴維權 完成</div>
-    </div>
-    <div class="card red">
-      <div class="icon">🏦</div>
-      <div class="label">永豐金餘額</div>
-      <div class="value">$100,000</div>
-      <div class="sub">2026-10-28 實額</div>
-    </div>
-  </div>
-
-  <!-- Alert -->
-  <div class="alert warn">
-    <div class="alert-icon">⚠️</div>
-    <div class="alert-text">
-      <strong>資金缺口約 $476,110</strong> — 永豐金餘額 $100,000 不足以支付全部待付款 $426,110。
-      另有鐵工小門窗戶、外牆鷹架尚未報價，實際金額會再增加。
+    <div class="card green">
+      <div class="icon">🧱</div>
+      <div class="label">泥作超付</div>
+      <div class="value">$25,050</div>
+      <div class="sub">已付 $400,000 ＞ 估價 $374,950（四期各 $100,000）</div>
     </div>
   </div>
 
@@ -220,34 +172,34 @@
       <div class="chart-wrap"><canvas id="chartPie"></canvas></div>
       <div>
         <div class="progress-item">
-          <div class="top"><span class="name">🔩 鐵工（邱創貴）</span><span class="amt">$604,600</span></div>
-          <div class="bar-bg"><div class="bar-paid" style="width:83.5%"></div><div class="bar-pending" style="width:16.5%"></div></div>
-          <div class="pct">已付 $505,000（83.5%）· 待付 $60,400（10%）</div>
+          <div class="top"><span class="name">🔩 鐵工（邱創貴）</span><span class="amt">$565,400</span></div>
+          <div class="bar-bg"><div class="bar-paid" style="width:97.3%"></div><div class="bar-pending" style="width:2.7%"></div></div>
+          <div class="pct">已付 $550,000（97.3%）· 尾款 $15,400（餘款於鐵門處理後支付）</div>
         </div>
         <div class="progress-item">
-          <div class="top"><span class="name">🧱 泥作（彭瑞良）</span><span class="amt">$826,120</span></div>
-          <div class="bar-bg"><div class="bar-paid" style="width:60.5%"></div><div class="bar-pending" style="width:39.5%"></div></div>
-          <div class="pct">已付 $500,000（60.5%）· 待付 $176,120（21.3%）· 含頂樓防水 $150,000 已結清</div>
+          <div class="top"><span class="name">🧱 泥作（彭瑞良）</span><span class="amt">$374,950</span></div>
+          <div class="bar-bg"><div class="bar-paid bar-done" style="width:100%"></div></div>
+          <div class="pct">已付 $400,000（四期各 $100,000）· 超付 $25,050</div>
         </div>
         <div class="progress-item">
-          <div class="top"><span class="name">🔌 水電（賴維權）</span><span class="amt">$423,500</span></div>
-          <div class="bar-bg"><div class="bar-paid" style="width:87%"></div><div class="bar-pending" style="width:13%"></div></div>
-          <div class="pct">已付 $370,000（87%，含天然氣復歸 $8,000、第2顆電錶 $12,000）· 待付 $53,500</div>
+          <div class="top"><span class="name">🔌 水電（賴維權）</span><span class="amt">$403,500</span></div>
+          <div class="bar-bg"><div class="bar-paid" style="width:86.7%"></div><div class="bar-pending" style="width:13.3%"></div></div>
+          <div class="pct">已付 $350,000（86.7%）· 待付 $53,500</div>
         </div>
         <div class="progress-item">
           <div class="top"><span class="name">🪟 鋁門窗</span><span class="amt">$298,190</span></div>
-          <div class="bar-bg"><div class="bar-paid" style="width:67%"></div><div class="bar-pending" style="width:33%"></div></div>
-          <div class="pct">已付 $200,000（67%）· 待付 $98,190（33%）</div>
+          <div class="bar-bg"><div class="bar-paid" style="width:67.1%"></div><div class="bar-pending" style="width:32.9%"></div></div>
+          <div class="pct">已付 $200,000（67.1%）· 待付 $98,190</div>
         </div>
         <div class="progress-item">
-          <div class="top"><span class="name">🔌 水電（李安煥）</span><span class="amt">$113,000</span></div>
+          <div class="top"><span class="name">💡 水電（李安煥）</span><span class="amt">$113,000</span></div>
           <div class="bar-bg"><div class="bar-paid bar-done" style="width:100%"></div></div>
           <div class="pct">✅ 已結清</div>
         </div>
         <div class="progress-item">
           <div class="top"><span class="name">⛏️ 打石（李育堂）</span><span class="amt">$120,000</span></div>
-          <div class="bar-bg"><div class="bar-paid" style="width:100%"></div></div>
-          <div class="pct">✅ 已結清 $120,000（$30,000+$20,000+11/13 結清 $70,000）</div>
+          <div class="bar-bg"><div class="bar-paid bar-done" style="width:100%"></div></div>
+          <div class="pct">✅ 已結清（113/8/19 付 $50,000 ＋ 11/13 結清 $70,000）</div>
         </div>
         <div class="progress-item">
           <div class="top"><span class="name">👷 小舅（陳德金）</span><span class="amt">$33,000</span></div>
@@ -264,8 +216,7 @@
     <div class="chart-wrap"><canvas id="chartBar"></canvas></div>
   </div>
 
-  <!-- 泥作 4 張估價單 -->
-    <!-- 廠商估價單分頁 -->
+  <!-- 廠商估價明細分頁 -->
   <div class="section">
     <h2>📑 各廠商估價明細</h2>
     <div class="vendor-tabs">
@@ -277,216 +228,132 @@
       <button class="vendor-tab" onclick="showVendor('demolition', this)">⛏️ 打石</button>
     </div>
 
+    <!-- 泥作 -->
     <div class="vendor-panel active" id="tab-masonry">
-      <div class="sum-line"><span>🧱 泥作（彭瑞良）</span><span>總價 <b>$826,120</b> · 已付 <b style="color:#27ae60">$400,000</b> · 待付 <b style="color:#c05621">$276,120</b>（另頂樓防水 $150,000 已結清）</span></div>
+      <div class="sum-line"><span>🧱 泥作（彭瑞良）</span><span>估價 <b>$374,950</b> · 已付 <b style="color:#27ae60">$400,000</b> · <b style="color:#27ae60">超付 $25,050</b></span></div>
       <div class="est-grid">
-      <div class="est-card" style="border-color:#f6ad55; background:#fffaf0;">
-        <div class="name">No. 2-3F 廁所</div>
-        <div class="desc">二、三樓浴室泥作防水貼磚工程（牆面+地面）</div>
-        <div class="amount" style="color:#c05621;">$178,200</div>
-        <div class="meta">115/06/15 · 未稅 · 4 項</div>
+        <div class="est-card" style="border-color:#68d391; background:#f0fff4;">
+          <div class="tag done">✅ 四期付清 $400,000</div>
+          <div class="name">泥作工程（113/11/19 估價）</div>
+          <div class="desc">一樓浴室、四樓牆壁貼磚、砌磚浴室牆、前後屋頂地板等 8 項</div>
+          <div class="amount" style="color:#27ae60;">$374,950</div>
+          <div class="meta">已付 4 期各 $100,000（2025/4、2025/9、2026/5、2026/12）· 超付 $25,050</div>
+        </div>
       </div>
-      <div class="est-card" style="border-color:#4fd1c5; background:#e6fffa;">
-        <div class="tag partial">🟢 已付 $400,000 / $676,120</div>
-        <div class="name">No. 最先的</div>
-        <div class="desc">一樓浴室粉粗底、彈性防水、貼磁磚（含流理台粉光）</div>
-        <div class="amount" style="color:#319795;">$239,750</div>
-        <div class="meta">115年7月 · 含工料 · 已付 $400,000 · 6 項</div>
-      </div>
-      <div class="est-card" style="border-color:#f6ad55; background:#fffaf0;">
-        <div class="name">No. torl</div>
-        <div class="desc">頂樓及 3F 廚房地板打除、施作彈性水泥防水層</div>
-        <div class="amount" style="color:#c05621;">$206,550</div>
-        <div class="meta">115/03/30 · 含工料 · 3 項</div>
-      </div>
-      <div class="est-card" style="border-color:#f6ad55; background:#fffaf0;">
-        <div class="name">No. 化糞池</div>
-        <div class="desc">客廳挖水管、灌管溝混凝土、化糞池材料與多期點工</div>
-        <div class="amount" style="color:#c05621;">$51,620</div>
-        <div class="meta">115/08/28 · 含工料 · 8 項</div>
-      </div>
-      </div>
-      <div style="margin-top:12px; padding:12px 16px; background:#f7fafc; border-radius:10px; font-size:14px;">
-        <strong>泥作合計 $676,120</strong> · 已付 $400,000 · <strong style="color:#c05621;">待付 $276,120</strong><br>
-        <span style="color:#718096; font-size:12px;">另：頂樓防水 $150,000 已結清（原估價 $374,950，部分項目未施作後重新整理）</span>
-      </div>
-      <button class="details-toggle" onclick="toggleDetails('masonry')">📋 展開/收起 完整估價明細</button>
+      <button class="details-toggle" onclick="toggleDetails('masonry')">📋 展開/收起 泥作完整明細</button>
       <div class="details-content" id="masonry">
-      <table class="detail">
-        <tr><th>估價單</th><th>工程項目</th><th>數量</th><th>單價</th><th>金額</th></tr>
-        <tr><td rowspan="4">No. 2-3F 廁所</td><td>二樓浴室牆面（粗底+彈性防水+貼磚）</td><td>5.6坪</td><td>$13,500</td><td>$75,600</td></tr>
-        <tr><td>二樓浴室地面（洩水+彈性防水+貼磚）</td><td>1坪</td><td>$13,500</td><td>$13,500</td></tr>
-        <tr><td>三樓浴室牆面（粗底+彈性防水+貼磚）</td><td>5.6坪</td><td>$13,500</td><td>$75,600</td></tr>
-        <tr><td>三樓浴室地面（洩水+彈性防水+貼磚）</td><td>1坪</td><td>$13,500</td><td>$13,500</td></tr>
-        <tr class="total"><td></td><td>小計（未稅）</td><td></td><td></td><td>$178,200</td></tr>
-        <tr><td rowspan="6">No. 最先的</td><td>一樓浴室地面（右）</td><td>0.7坪</td><td>$11,000</td><td>$7,700</td></tr>
-        <tr><td>一樓浴室地面（左）</td><td>3.4坪</td><td>$11,000</td><td>$37,400</td></tr>
-        <tr><td>流理台泥作粉光</td><td>0.5坪</td><td>$11,000</td><td>$5,500</td></tr>
-        <tr><td>一樓浴室局部牆面貼磁磚</td><td>3坪</td><td>$5,000</td><td>$15,000</td></tr>
-        <tr><td>一樓浴室大面積牆面（粗底+彈性防水+貼磚）</td><td>15.34坪</td><td>$11,000</td><td>$168,750</td></tr>
-        <tr><td>工資/工序差額調節</td><td>1式</td><td>$5,400</td><td>$5,400</td></tr>
-        <tr class="total"><td></td><td>小計（含工料）</td><td></td><td></td><td>$239,750</td></tr>
-        <tr><td rowspan="2">No. torl</td><td>頂樓地板打除+彈性水泥</td><td>7.5坪</td><td>$8,500</td><td>$63,750</td></tr>
-        <tr><td>3F廚房地板打除+彈性水泥</td><td>16.8坪</td><td>$8,500</td><td>$142,800</td></tr>
-        <tr class="total"><td></td><td>小計（含工料）</td><td></td><td></td><td>$206,550</td></tr>
-        <tr><td rowspan="8">No. 化糞池</td><td>水泥與相關耗材</td><td>1式</td><td>$1,720</td><td>$1,720</td></tr>
-        <tr><td>客廳挖水管（大工）</td><td>1.5工</td><td>$3,500</td><td>$5,250</td></tr>
-        <tr><td>客廳挖水管（小工）</td><td>1.5工</td><td>$2,000</td><td>$3,000</td></tr>
-        <tr><td>灌管溝混凝土</td><td>1式</td><td>$3,500</td><td>$3,500</td></tr>
-        <tr><td>灌管溝工資（兩人）</td><td>2工</td><td>$1,500</td><td>$3,000</td></tr>
-        <tr><td>灌管溝鏟板</td><td>3片</td><td>$300</td><td>$900</td></tr>
-        <tr><td>配電管點工及多期工資</td><td>1式</td><td>$32,250</td><td>$32,250</td></tr>
-        <tr><td>鐵件五金配合項</td><td>1式</td><td>$2,000</td><td>$2,000</td></tr>
-        <tr class="total"><td></td><td>小計（含工料）</td><td></td><td></td><td>$51,620</td></tr>
-      </table>
-    </div>
+        <div class="detail-block">
+          <div class="detail-block-title">📋 工程明細（$374,950 未稅）</div>
+          <table class="detail">
+            <tr><th>#</th><th>項目</th><th>數量</th><th>單價</th><th>金額</th></tr>
+            <tr><td>1</td><td>一樓浴室（含牆壁打粗底＋壁地磚／彈性水泥貼磁磚）</td><td colspan="3" style="color:#718096">14.6 坪（含打粗底 6 坪）</td><td>$100,600</td></tr>
+            <tr><td>2</td><td>流理台牆壁粉光</td><td>3 坪</td><td>$5,000</td><td>$15,000</td></tr>
+            <tr><td>3</td><td>塑膠門 75×190</td><td>3 組</td><td>$4,500</td><td>$13,500</td></tr>
+            <tr><td>4</td><td>四樓牆壁貼磁磚 25.6×8.8 尺</td><td>6.25 坪</td><td>$11,000</td><td>$68,750</td></tr>
+            <tr><td>5</td><td>四樓浴室地板 8.4×4.4 尺</td><td>1 坪</td><td>$11,000</td><td>$11,000</td></tr>
+            <tr><td>6</td><td>砌磚浴室牆 17.2×8.8 尺</td><td>4.2 坪</td><td>$12,000</td><td>$50,400</td></tr>
+            <tr><td>7</td><td>後面屋頂地板 貼 40×40</td><td>6.2 坪</td><td>$6,000</td><td>$37,200</td></tr>
+            <tr><td>8</td><td>前面屋頂地板 打除、釘點焊網、摻七里石</td><td>13 坪</td><td>$6,500</td><td>$84,500</td></tr>
+            <tr class="total"><td colspan="4">合計（未稅）</td><td>$374,950</td></tr>
+          </table>
+        </div>
+        <div class="detail-block">
+          <div class="detail-block-title">💰 付款記錄（四期各 $100,000）</div>
+          <table class="detail">
+            <tr><th>日期</th><th>期別</th><th>金額</th><th>備註</th></tr>
+            <tr><td>2025/04/11</td><td>第一期</td><td>$100,000</td><td>前期款</td></tr>
+            <tr><td>2025/09/02</td><td>第二期</td><td>$100,000</td><td>第二期款</td></tr>
+            <tr><td>2026/05/12</td><td>第三期</td><td>$100,000</td><td>第三期款</td></tr>
+            <tr><td>2026/12/01</td><td>第四期</td><td>$100,000</td><td>第四期款</td></tr>
+            <tr class="total"><td colspan="2">已付合計</td><td>$400,000</td><td>超付 $25,050</td></tr>
+          </table>
+        </div>
+      </div>
+      <a class="open-btn" href="彭瑞良泥作估價單.html" target="_blank">📄 開啟完整估價單 ↗</a>
     </div>
 
+    <!-- 鐵工 -->
     <div class="vendor-panel" id="tab-iron">
-      <div class="sum-line"><span>🔩 鐵工（邱創貴）</span><span>總價 <b>$604,600</b> · 已付 <b style="color:#27ae60">$500,000</b> · 待付 <b style="color:#c05621">$65,400</b></span></div>
+      <div class="sum-line"><span>🔩 鐵工（邱創貴）</span><span>估價 <b>$565,400</b> · 已付 <b style="color:#27ae60">$550,000</b> · 尾款 <b style="color:#e67e22">$15,400</b></span></div>
       <div class="est-grid">
-        <div class="est-card" style="border-color:#e2e8f0; background:#f7fafc;">
-          <div class="tag partial">🟢 已付 $200,000</div>
+        <div class="est-card" style="border-color:#f6ad55; background:#fffaf0;">
           <div class="name">估價單一：室內工程</div>
-          <div class="desc">牆壁白鐵壁板 78.9坪、樓梯扶手等室內鐵工</div>
+          <div class="desc">牆壁白鐵壁板 78.9 坪、鷹架、打矽立康</div>
           <div class="amount" style="color:#2c3e50;">$292,700</div>
-          <div class="meta">已付 $200,000 · 待付 $92,700</div>
         </div>
-        <div class="est-card" style="border-color:#e2e8f0; background:#f7fafc;">
+        <div class="est-card" style="border-color:#f6ad55; background:#fffaf0;">
           <div class="name">估價單二：洗衣間工程</div>
-          <div class="desc">洗衣間鐵工（不含鋼架）</div>
-          <div class="amount" style="color:#c05621;">$126,000</div>
-                  </div>
-        <div class="est-card" style="border-color:#e2e8f0; background:#f7fafc;">
-          <div class="name">估價單三：3F牆壁+後面牆壁</div>
-          <div class="desc">三樓牆壁及後方牆壁鐵工</div>
-          <div class="amount" style="color:#c05621;">$98,400</div>
-                  </div>
-        <div class="est-card" style="border-color:#f6ad55; background:#fffaf0;">
-          <div class="name">窗戶包鐵框（防滲水）</div>
-          <div class="desc">全屋窗戶邊框包鐵皮，避免日後滲水（鐵工施作項目之一）</div>
-          <div class="amount" style="color:#c05621;">$39,200</div>
-          <div class="meta">2026/9/28 與邱創貴師傅議定 · 單價 $400/米 × 全部窗戶共 98 米</div>
+          <div class="desc">蓋白鐵琉璃瓦（含 3F 鋼架）＋牆壁白鐵壁板（不含小門窗戶）</div>
+          <div class="amount" style="color:#2c3e50;">$126,000</div>
         </div>
         <div class="est-card" style="border-color:#f6ad55; background:#fffaf0;">
-          <div class="name">16個窗戶加包鐵皮（新增工程）</div>
-          <div class="desc">窗收邊 161 × $300，共16個窗戶，含包鐵皮工數（新增項目）</div>
-          <div class="amount" style="color:#c05621;">$48,300</div>
-          <div class="meta">2026/11/25 議定加價 · 已付 $200,000</div>
+          <div class="name">估價單三：3F 牆壁＋後面牆壁</div>
+          <div class="desc">3F 牆壁骨架 12 坪、鷹架、後面牆壁 3.8 坪（115/07/25）</div>
+          <div class="amount" style="color:#2c3e50;">$98,400</div>
         </div>
-        <div class="est-card" style="border-color:#e2e8f0; background:#f7fafc;">
-          <div class="tag partial">🟢 頭期款已付 $100,000</div>
-          <div class="name">外牆鷹架（新增工程）</div>
-          <div class="desc">外牆施工鷹架搭設</div>
-          <div class="amount" style="color:#718096;">總價待報價</div>
-          <div class="meta">2026/09/27 已付頭期款 $100,000</div>
-        </div>
-        <div class="est-card" style="border-color:#e2e8f0; background:#f7fafc;">
-          <div class="name">小門窗戶</div>
-          <div class="desc">小門窗戶鐵工</div>
-          <div class="amount" style="color:#a0aec0;">待報價</div>
-          <div class="meta"></div>
+        <div class="est-card" style="border-color:#4fd1c5; background:#e6fffa;">
+          <div class="tag partial">➕ 新增工程</div>
+          <div class="name">16 個窗戶加包鐵皮（窗收邊）</div>
+          <div class="desc">窗收邊 161 × $300，含包鐵皮工數</div>
+          <div class="amount" style="color:#2c3e50;">$48,300</div>
         </div>
       </div>
-      <button class="details-toggle" onclick="toggleDetails('iron')">📋 展開/收起 鐵工完整估價明細</button>
+      <button class="details-toggle" onclick="toggleDetails('iron')">📋 展開/收起 鐵工完整明細</button>
       <div class="details-content" id="iron">
         <div class="detail-block">
-          <div class="detail-block-title">估價單一：室內工程（$292,700）</div>
+          <div class="detail-block-title">📋 三張估價單明細（合計 $517,100）</div>
           <table class="detail">
             <tr><th>項目</th><th>數量</th><th>單價</th><th>金額</th></tr>
-            <tr><td>牆壁、白鐵壁板</td><td>78.9坪</td><td>$3,000/坪</td><td>$236,700</td></tr>
-            <tr><td>鷹架</td><td>一式</td><td>—</td><td>$50,000</td></tr>
-            <tr><td>打矽立康</td><td>一式</td><td>—</td><td>$6,000</td></tr>
-            <tr class="total"><td colspan="3">小計</td><td>$292,700</td></tr>
+            <tr><td>估價單一：牆壁、白鐵壁板</td><td>78.9 坪</td><td>$3,000/坪</td><td>$236,700</td></tr>
+            <tr><td>估價單一：鷹架</td><td>一式</td><td>—</td><td>$50,000</td></tr>
+            <tr><td>估價單一：打矽立康</td><td>一式</td><td>—</td><td>$6,000</td></tr>
+            <tr><td>估價單二：蓋白鐵 琉璃瓦（含 3F 鋼架）</td><td>10 坪</td><td>$9,000/坪</td><td>$90,000</td></tr>
+            <tr><td>估價單二：牆壁 白鐵壁板（內鋁板）</td><td>12 坪</td><td>$3,000/坪</td><td>$36,000</td></tr>
+            <tr><td>估價單三：3F 牆壁骨架</td><td>12 坪</td><td>$6,000/坪</td><td>$72,000</td></tr>
+            <tr><td>估價單三：鷹架</td><td>一式</td><td>—</td><td>$15,000</td></tr>
+            <tr><td>估價單三：後面牆壁</td><td>3.8 坪</td><td>$3,000/坪</td><td>$11,400</td></tr>
+            <tr><td>新增：16 窗加包鐵皮（窗收邊 161 × $300）</td><td>1 式</td><td>—</td><td>$48,300</td></tr>
+            <tr class="total"><td colspan="3">合計</td><td>$565,400</td></tr>
           </table>
         </div>
         <div class="detail-block">
-          <div class="detail-block-title">估價單二：洗衣間工程（$126,000，不含小門窗戶）</div>
-          <table class="detail">
-            <tr><th>項目</th><th>數量</th><th>單價</th><th>金額</th></tr>
-            <tr><td>蓋白鐵 琉璃瓦（含3F鋼架）</td><td>10坪</td><td>$9,000/坪</td><td>$90,000</td></tr>
-            <tr><td>牆壁 白鐵壁板（內鋁板）</td><td>12坪</td><td>$3,000/坪</td><td>$36,000</td></tr>
-            <tr><td>小門窗戶</td><td>外加</td><td>—</td><td>另報</td></tr>
-            <tr class="total"><td colspan="3">小計</td><td>$126,000</td></tr>
-          </table>
-        </div>
-        <div class="detail-block">
-          <div class="detail-block-title">估價單三：3F牆壁+後面牆壁（$98,400，115/07/25）</div>
-          <table class="detail">
-            <tr><th>項目</th><th>數量</th><th>單價</th><th>金額</th></tr>
-            <tr><td>3F牆壁骨架</td><td>12坪</td><td>$6,000/坪</td><td>$72,000</td></tr>
-            <tr><td>鷹架</td><td>一式</td><td>—</td><td>$15,000</td></tr>
-            <tr><td>後面牆壁</td><td>3.8坪</td><td>$3,000/坪</td><td>$11,400</td></tr>
-            <tr class="total"><td colspan="3">小計</td><td>$98,400</td></tr>
-          </table>
-        </div>
-        <div class="detail-block">
-          <div class="detail-block-title">💰 付款記錄（已付 $600,000）</div>
+          <div class="detail-block-title">💰 付款記錄</div>
           <table class="detail">
             <tr><th>日期</th><th>金額</th><th>方式</th><th>備註</th></tr>
             <tr><td>2026/08/12</td><td>$200,000</td><td>轉帳</td><td>頭期款</td></tr>
             <tr><td>2026/09/27</td><td>$100,000</td><td>轉帳</td><td>外牆鷹架頭期款（新增工程）</td></tr>
-            <tr><td>2026/10/28</td><td>$200,000</td><td>轉帳</td><td>工程款</td></tr>
-            <tr><td>2026/11/25</td><td>$200,000</td><td>轉帳</td><td>追加16窗戶加包鐵皮工程款</td></tr>
+            <tr><td>2026/11/25</td><td>$200,000</td><td>轉帳</td><td>追加 16 窗加包鐵皮工程款</td></tr>
+            <tr><td>2026/12/01</td><td>$50,000</td><td>轉帳</td><td>12/01 付款</td></tr>
+            <tr class="total"><td colspan="2">已付合計</td><td>$550,000</td><td>尾款 $15,400</td></tr>
           </table>
+          <p style="font-size:13px; color:#718096; margin-top:8px;">✅ 尾款尚有 $15,400，餘款於鐵門處理後支付。</p>
         </div>
       </div>
       <a class="open-btn" href="邱創貴鐵工估價單.html" target="_blank">📄 開啟完整估價單 ↗</a>
     </div>
 
+    <!-- 水電（賴） -->
     <div class="vendor-panel" id="tab-elec-lai">
-      <div class="sum-line"><span>🔌 水電（賴維權）</span><span>總價 <b>$423,500</b> · 已付 <b style="color:#27ae60">$370,000</b> · 待付 <b style="color:#c05621">$53,500</b>（87%）</span></div>
+      <div class="sum-line"><span>🔌 水電（賴維權）</span><span>估價 <b>$403,500</b> · 已付 <b style="color:#27ae60">$350,000</b> · 待付 <b style="color:#e67e22">$53,500</b>（86.7%）</span></div>
       <div class="est-grid">
-        <div class="est-card" style="border-color:#e2e8f0; background:#f7fafc;">
+        <div class="est-card" style="border-color:#f6ad55; background:#fffaf0;">
           <div class="tag partial">🟢 已付 $350,000</div>
-          <div class="name">全室水電工程</div>
-          <div class="desc">全室水電管路配置與施作＋天然氣管路復歸（三期付款：5/1 $200,000、8/7 $150,000、10/23 $8,000）＋11/11 第2顆電錶 $12,000</div>
-          <div class="amount" style="color:#2c3e50;">$423,500</div>
+          <div class="name">全室水電工程（含全戶水電）</div>
+          <div class="desc">兩期付款：5/1 $200,000、8/7 $150,000</div>
+          <div class="amount" style="color:#2c3e50;">$403,500</div>
           <div class="meta">待付 $53,500</div>
         </div>
       </div>
-      <button class="details-toggle" onclick="toggleDetails('elec-lai')">📋 展開/收起 水電(賴)完整估價明細</button>
+      <button class="details-toggle" onclick="toggleDetails('elec-lai')">📋 展開/收起 水電(賴)完整明細</button>
       <div class="details-content" id="elec-lai">
-        <div class="detail-block">
-          <div class="detail-block-title">📋 報價明細（原報價 13 項 $335,500）</div>
-          <table class="detail">
-            <tr><th>項目</th><th style="text-align:right">金額</th><th></th></tr>
-            <tr><td>1F線路更換含器具拆除</td><td style="text-align:right">$48,000</td><td></td></tr>
-            <tr><td>2F線路更換含器具拆除</td><td style="text-align:right">$48,000</td><td></td></tr>
-            <tr><td>3F線路更換及廚房電源箱（不含插座分路配置）</td><td style="text-align:right">$58,000</td><td></td></tr>
-            <tr><td>1F浴室冷熱水管路配置</td><td style="text-align:right">$18,000</td><td></td></tr>
-            <tr><td>2F浴室冷熱水管路配置</td><td style="text-align:right">$9,000</td><td></td></tr>
-            <tr><td>3F浴室冷熱水管路配置</td><td style="text-align:right">$9,000</td><td></td></tr>
-            <tr><td>4F排水管修改</td><td style="text-align:right">$3,500</td><td></td></tr>
-            <tr><td>2F申請電錶及施工</td><td style="text-align:right">$38,000</td><td></td></tr>
-            <tr><td>4F水塔配置下水管路及私錶2組</td><td style="text-align:right">$22,000</td><td></td></tr>
-            <tr><td>1~4F瓦斯配管白鐵含洗孔</td><td style="text-align:right">$28,000</td><td></td></tr>
-            <tr><td>3F開關箱移位打牆配管</td><td style="text-align:right">$16,000</td><td></td></tr>
-            <tr><td>管路壁面深度修改及配管</td><td style="text-align:right">$23,000</td><td></td></tr>
-            <tr><td>4F線路更換含浴室配線</td><td style="text-align:right">$15,000</td><td></td></tr>
-            <tr class="total"><td>原報價小計</td><td style="text-align:right">$335,500</td><td></td></tr>
-          </table>
-        </div>
-        <div class="detail-block">
-          <div class="detail-block-title">➕ 追加／加購（$68,000）</div>
-          <table class="detail">
-            <tr><th>項目</th><th style="text-align:right">金額</th><th>日期</th></tr>
-            <tr><td>1F加裝抽水機、舊水塔移到頂樓、頂樓加裝加壓馬達、控制線</td><td style="text-align:right">$24,000</td><td style="text-align:right">2026/5/3 追加</td></tr>
-            <tr><td>1F小間廁所馬桶</td><td style="text-align:right">$8,000</td><td style="text-align:right">2026/4/22 加裝</td></tr>
-            <tr><td>頂樓水塔新增一顆2噸</td><td style="text-align:right">$16,000</td><td style="text-align:right">2026/5/6 加購</td></tr>
-            <tr><td>電線漲價價差</td><td style="text-align:right">$20,000</td><td style="text-align:right"></td></tr>
-            <tr><td>2F新增第2顆電錶（補足稅金）</td><td style="text-align:right">$12,000</td><td style="text-align:right">2026/11/11 追加</td></tr>
-            <tr class="total"><td>追加加購小計</td><td style="text-align:right">$80,000</td><td></td></tr>
-          </table>
-        </div>
         <div class="detail-block">
           <div class="detail-block-title">🧾 合計</div>
           <table class="detail">
-            <tr class="total"><td>總價</td><td style="text-align:right">$423,500</td><td></td></tr>
-            <tr><td>已付款</td><td style="text-align:right">$370,000</td><td></td></tr>
-            <tr class="total"><td>待付款</td><td style="text-align:right">$53,500</td><td></td></tr>
+            <tr><th>項目</th><th>金額</th></tr>
+            <tr class="total"><td>估價總額（含全戶水電）</td><td>$403,500</td></tr>
+            <tr><td>已付款</td><td style="color:#27ae60; font-weight:700">$350,000</td></tr>
+            <tr class="total"><td>待付款</td><td style="color:#e67e22; font-weight:700">$53,500</td></tr>
           </table>
-          <p style="font-size:13px; color:#718096; margin-top:8px;">※ 不含裝潢管路開關配置、衛浴設備及燈具器具。<br>※ 水錶配置：1樓外牆總水錶；2樓獨立水錶；3+4樓獨立水錶；1樓用水＝總水錶−2樓−(3+4樓)。</p>
         </div>
         <div class="detail-block">
           <div class="detail-block-title">💰 付款記錄</div>
@@ -494,36 +361,34 @@
             <tr><th>日期</th><th>金額</th><th>方式</th><th>備註</th></tr>
             <tr><td>2026/05/01</td><td>$200,000</td><td>轉帳</td><td>第一期款</td></tr>
             <tr><td>2026/08/07</td><td>$150,000</td><td>轉帳</td><td>第二期款</td></tr>
-            <tr><td>2026/10/23</td><td>$8,000</td><td>轉帳</td><td>天然氣管路復歸（已併入總價）</td></tr>
-            <tr><td>2026/11/11</td><td>$12,000</td><td>轉帳</td><td>新增第2顆電錶（補足稅金）</td></tr>
-            <tr class="total"><td colspan="3">已付款</td><td>$370,000</td></tr>
+            <tr class="total"><td colspan="2">已付合計</td><td>$350,000</td><td>待付 $53,500</td></tr>
           </table>
         </div>
       </div>
       <a class="open-btn" href="賴維權水電估價單.html" target="_blank">📄 開啟完整估價單 ↗</a>
     </div>
 
+    <!-- 水電（李） -->
     <div class="vendor-panel" id="tab-elec-li">
-      <div class="sum-line"><span>💡 水電（李安煥）</span><span>總價 <b>$113,000</b> · <b style="color:#27ae60">✅ 已結清</b></span></div>
+      <div class="sum-line"><span>💡 水電（李安煥）</span><span>估價 <b>$113,000</b> · <b style="color:#27ae60">✅ 已結清</b>（2026/01/14 現金）</span></div>
       <div class="est-grid">
-        <div class="est-card" style="border-color:#e2e8f0; background:#f7fafc;">
-          <div class="tag partial">🟢 已結清</div>
-          <div class="name">水電前段工程</div>
-          <div class="desc">前期水電工程（2026/01/14 現金結清）</div>
-          <div class="amount" style="color:#2c3e50;">$113,000</div>
-          <div class="meta">✅ 已結清</div>
+        <div class="est-card" style="border-color:#68d391; background:#f0fff4;">
+          <div class="tag done">✅ 已結清</div>
+          <div class="name">水電前段工程（115/01/14 · 未稅）</div>
+          <div class="desc">配管、污水排水管、開關盒、弱電箱、抽水肥等 7 項</div>
+          <div class="amount" style="color:#27ae60;">$113,000</div>
         </div>
       </div>
-      <button class="details-toggle" onclick="toggleDetails('elec-li')">📋 展開/收起 水電(李)完整估價明細</button>
+      <button class="details-toggle" onclick="toggleDetails('elec-li')">📋 展開/收起 水電(李)完整明細</button>
       <div class="details-content" id="elec-li">
         <div class="detail-block">
-          <div class="detail-block-title">📋 明細（115年1月14日 · 未稅 · 已結清）</div>
+          <div class="detail-block-title">📋 明細（115 年 1 月 14 日 · 未稅）</div>
           <table class="detail">
             <tr><th>#</th><th>項目</th><th>數量</th><th>金額</th></tr>
-            <tr><td>1</td><td>1F 配管室冷熱 + 加工資</td><td>一式</td><td>$28,500</td></tr>
-            <tr><td>2</td><td>4F 浴室配冷熱水管 + 加工資</td><td>一式</td><td>$13,000</td></tr>
-            <tr><td>3</td><td>2F、3F 浴室配冷水管 + 材料加工資</td><td>一式</td><td>$13,000</td></tr>
-            <tr><td>4</td><td>1F 配污水排水管 + 材料加工資</td><td>一式</td><td>$24,500</td></tr>
+            <tr><td>1</td><td>1F 配管室冷熱＋加工資</td><td>一式</td><td>$28,500</td></tr>
+            <tr><td>2</td><td>4F 浴室配冷熱水管＋加工資</td><td>一式</td><td>$13,000</td></tr>
+            <tr><td>3</td><td>2F、3F 浴室配冷水管＋材料加工資</td><td>一式</td><td>$13,000</td></tr>
+            <tr><td>4</td><td>1F 配污水排水管＋材料加工資</td><td>一式</td><td>$24,500</td></tr>
             <tr><td>5</td><td>1F、2F、3F 更換開關盒加開關</td><td>一式</td><td>$28,500</td></tr>
             <tr><td>6</td><td>1F、2F、3F 加裝弱電箱</td><td>一式</td><td>$13,500</td></tr>
             <tr><td>7</td><td>抽水肥</td><td>一式</td><td>$5,000</td></tr>
@@ -534,54 +399,28 @@
       <a class="open-btn" href="李安煥水電估價單.html" target="_blank">📄 開啟完整估價單 ↗</a>
     </div>
 
+    <!-- 鋁門窗 -->
     <div class="vendor-panel" id="tab-alu">
-      <div class="sum-line"><span>🪟 鋁門窗</span><span>總價 <b>$298,190</b> · 已付 <b style="color:#27ae60">$200,000</b> · 待付 <b style="color:#c05621">$98,190</b>（67%）</span></div>
+      <div class="sum-line"><span>🪟 鋁門窗</span><span>估價 <b>$298,190</b> · 已付 <b style="color:#27ae60">$200,000</b> · 待付 <b style="color:#e67e22">$98,190</b>（67.1%）</span></div>
       <div class="est-grid">
-        <div class="est-card" style="border-color:#e2e8f0; background:#f7fafc;">
+        <div class="est-card" style="border-color:#f6ad55; background:#fffaf0;">
           <div class="tag partial">🟢 已付 $200,000</div>
-          <div class="name">全屋鋁門窗工程</div>
-          <div class="desc">全屋鋁門窗換裝（兩期付款：5/26 $100,000、6/30 $100,000）</div>
+          <div class="name">全屋鋁門窗工程（含材料＋施工）</div>
+          <div class="desc">兩期付款：5/26 $100,000（第一期）、6/30 $100,000（材料款）</div>
           <div class="amount" style="color:#2c3e50;">$298,190</div>
           <div class="meta">待付 $98,190</div>
         </div>
       </div>
-      <button class="details-toggle" onclick="toggleDetails('alu')">📋 展開/收起 鋁門窗完整估價明細</button>
+      <button class="details-toggle" onclick="toggleDetails('alu')">📋 展開/收起 鋁門窗完整明細</button>
       <div class="details-content" id="alu">
-        <div class="detail-block">
-          <div class="detail-block-title">📋 報價單一：全屋鋁門窗（$262,090）</div>
-          <table class="detail">
-            <tr><th>樓層</th><th>品項</th><th>規格（寬x高 cm）</th><th>數量</th><th style="text-align:right">單價</th><th style="text-align:right">金額</th></tr>
-            <tr><td>1F</td><td style="text-align:center">側窗</td><td style="text-align:center">134 x 165</td><td style="text-align:right">$3</td><td style="text-align:right">$14,900</td><td style="font-size:12px;color:#718096">44700</td></tr>
-            <tr><td>1F</td><td style="text-align:center">廚房窗</td><td style="text-align:center">116 x 144</td><td style="text-align:right">$1</td><td style="text-align:right">$12,480</td><td style="font-size:12px;color:#718096">12480</td></tr>
-            <tr><td>1F</td><td style="text-align:center">樓梯口</td><td style="text-align:center">134 x 144</td><td style="text-align:right">$1</td><td style="text-align:right">$14,460</td><td style="font-size:12px;color:#718096">14460</td></tr>
-            <tr><td>2F</td><td style="text-align:center">前大窗</td><td style="text-align:center">267 x 165</td><td style="text-align:right">$1</td><td style="text-align:right">$29,680</td><td style="font-size:12px;color:#718096">29680</td></tr>
-            <tr><td>2F</td><td style="text-align:center">三合一門</td><td style="text-align:center">91 x 243（5厚玻璃）</td><td style="text-align:right">$1</td><td style="text-align:right">$16,700</td><td style="font-size:12px;color:#718096">16700</td></tr>
-            <tr><td>2F</td><td style="text-align:center">側窗</td><td style="text-align:center">134 x 165</td><td style="text-align:right">$4</td><td style="text-align:right">$14,900</td><td style="font-size:12px;color:#718096">59600</td></tr>
-            <tr><td>3F</td><td style="text-align:center">3扇窗</td><td style="text-align:center">131 x 147</td><td style="text-align:right">$3</td><td style="text-align:right">$14,660</td><td style="font-size:12px;color:#718096">43980</td></tr>
-            <tr><td>3F</td><td style="text-align:center">女兒房間窗</td><td style="text-align:center">131 x 147</td><td style="text-align:right">$1</td><td style="text-align:right">$14,900</td><td style="font-size:12px;color:#718096">14900</td></tr>
-            <tr><td>3F</td><td style="text-align:center">後側窗</td><td style="text-align:center">118 x 147</td><td style="text-align:right">$1</td><td style="text-align:right">$12,590</td><td style="font-size:12px;color:#718096">12590</td></tr>
-            <tr><td>3F</td><td style="text-align:center">正後窗</td><td style="text-align:center">128 x 140（玻璃挖洞）</td><td style="text-align:right">$1</td><td style="text-align:right">$13,000</td><td style="font-size:12px;color:#718096">13000</td></tr>
-            <tr class="total"><td colspan="5">報價單一合計</td><td style="text-align:right">$262,090</td></tr>
-          </table>
-        </div>
-        <div class="detail-block">
-          <div class="detail-block-title">📋 報價單二：門窗加購（$36,100）</div>
-          <table class="detail">
-            <tr><th></th><th>品項</th><th>規格（寬x高 cm）</th><th>數量</th><th style="text-align:right">單價</th><th style="text-align:right">金額</th></tr>
-            <tr><td></td><td style="text-align:center">2F 走道門（水平鎖）</td><td style="text-align:center">91 x 248</td><td style="text-align:right">$1</td><td style="text-align:right">$10,100</td><td style="font-size:12px;color:#718096">10100</td></tr>
-            <tr><td></td><td style="text-align:center">2、3F 浴室門</td><td style="text-align:center">79 x 193</td><td style="text-align:right">$2</td><td style="text-align:right">$7,800</td><td style="font-size:12px;color:#718096">15600</td></tr>
-            <tr><td></td><td style="text-align:center">浴室窗</td><td style="text-align:center">90 x 62</td><td style="text-align:right">$2</td><td style="text-align:right">$5,200</td><td style="font-size:12px;color:#718096">10400</td></tr>
-            <tr class="total"><td></td><td colspan="4">小計（列示項目）</td><td style="text-align:right">$36,100</td></tr>
-          </table>
-        </div>
         <div class="detail-block">
           <div class="detail-block-title">🧾 合計</div>
           <table class="detail">
-            <tr class="total"><td colspan="5">總價</td><td style="text-align:right">$298,190</td></tr>
-            <tr><td colspan="5">已付款</td><td style="text-align:right">$200,000</td></tr>
-            <tr class="total"><td colspan="5">待付款</td><td style="text-align:right">$98,190</td></tr>
+            <tr><th>項目</th><th>金額</th></tr>
+            <tr class="total"><td>估價總額（含材料＋施工）</td><td>$298,190</td></tr>
+            <tr><td>已付款</td><td style="color:#27ae60; font-weight:700">$200,000</td></tr>
+            <tr class="total"><td>待付款</td><td style="color:#e67e22; font-weight:700">$98,190</td></tr>
           </table>
-          <p style="font-size:13px; color:#718096; margin-top:8px;">※ 另有丈量記錄：2F前 165x150、2F側 134x150、3F後（廚房）140x128、3F側 147x43、1F側 165x134、1F側 146x116、3F女兒房 129x131（矮40x40）。</p>
         </div>
         <div class="detail-block">
           <div class="detail-block-title">💰 付款記錄</div>
@@ -589,22 +428,41 @@
             <tr><th>日期</th><th>金額</th><th>方式</th><th>備註</th></tr>
             <tr><td>2026/05/26</td><td>$100,000</td><td>轉帳</td><td>第一期款</td></tr>
             <tr><td>2026/06/30</td><td>$100,000</td><td>轉帳</td><td>材料款</td></tr>
-            <tr class="total"><td colspan="3">已付款</td><td>$200,000</td></tr>
+            <tr class="total"><td colspan="2">已付合計</td><td>$200,000</td><td>待付 $98,190</td></tr>
           </table>
         </div>
       </div>
       <a class="open-btn" href="鋁門窗估價單.html" target="_blank">📄 開啟完整估價單 ↗</a>
     </div>
 
+    <!-- 打石 -->
     <div class="vendor-panel" id="tab-demolition">
-      <div class="sum-line"><span>⛏️ 打石（李育堂壇主）</span><span>工資 <b>$120,000</b> · <b style="color:#27ae60">✅ 已結清</b></span></div>
+      <div class="sum-line"><span>⛏️ 打石（李育堂壇主）</span><span>總工資 <b>$120,000</b> · <b style="color:#27ae60">✅ 已結清</b>（113/8/19 付 $50,000 ＋ 11/13 結清 $70,000）</span></div>
       <div class="est-grid">
-        <div class="est-card" style="border-color:#e2e8f0; background:#f7fafc;">
-          <div class="tag partial">🟢 已結清 $120,000</div>
-          <div class="name">打石工程工資</div>
-          <div class="desc">總工資 $120,000：已付 5 萬（113/8/19 付 3萬+2萬）＋2026/11/13 19:10 轉帳 $70,000 結清。（帳單結算 $79,500 為部份項目核對用：管溝$16,500＋追加工資$33,000＋廢料$8,000−車資$20,000）</div>
-          <div class="amount" style="color:#2c3e50;">$120,000</div>
-          <div class="meta">✅ 全數結清 ｜ 4張單：水電估價單＋No 815321/815322/815323（113年8月～115年11月）</div>
+        <div class="est-card" style="border-color:#68d391; background:#f0fff4;">
+          <div class="tag done">✅ 已結清</div>
+          <div class="name">打石工程（含化糞池打除、管溝、清運）</div>
+          <div class="desc">4 張單：水電估價單 ＋ No 815321/815322/815323（113 年 8 月～115 年 11 月）</div>
+          <div class="amount" style="color:#27ae60;">$120,000</div>
+          <div class="meta">帳單結算 $79,500（含車資抵扣 $20,000）· 單據外工資依憲哥確認</div>
+        </div>
+      </div>
+      <button class="details-toggle" onclick="toggleDetails('demolition')">📋 展開/收起 打石完整明細</button>
+      <div class="details-content" id="demolition">
+        <div class="detail-block">
+          <div class="detail-block-title">💰 總結算（No 815323，115 年 11 月）</div>
+          <table class="detail">
+            <tr><th>項目</th><th style="text-align:right">金額</th><th>狀態</th></tr>
+            <tr><td>工程估計 5 萬元（113/8/19 付 $30,000＋$20,000）</td><td style="text-align:right" class="paid">$50,000</td><td>已付</td></tr>
+            <tr><td>車資預估</td><td style="text-align:right">$20,000</td><td>未付（抵扣）</td></tr>
+            <tr><td>追加水電管溝</td><td style="text-align:right">$16,500</td><td></td></tr>
+            <tr><td class="sub">追加工資：電銬 6 工 ＋ 小工 10 工</td><td style="text-align:right">$33,000</td><td></td></tr>
+            <tr><td>化糞池廢料（8 車 1 台）</td><td style="text-align:right">$8,000</td><td></td></tr>
+            <tr class="total"><td>共計</td><td style="text-align:right">$79,500</td><td></td></tr>
+            <tr class="total"><td>總工資（單據外含工資）</td><td style="text-align:right">$120,000</td><td></td></tr>
+            <tr class="total"><td>已付 $50,000 ＋ 11/13 結清</td><td style="text-align:right" style="color:#27ae60">$70,000</td><td>✅ 已付清</td></tr>
+          </table>
+          <p style="font-size:13px; color:#718096; margin-top:8px;">※ 11/13 轉帳 $70,000 結清後，全數付清。</p>
         </div>
       </div>
       <a class="open-btn" href="李育堂打石估價單.html" target="_blank">📄 開啟完整估價單 ↗</a>
@@ -617,46 +475,50 @@
     <div class="timeline">
       <div class="tl-item"><div class="tl-date">2024/08/17</div><div class="tl-content"><strong>李育堂（打石）</strong> · 現金 <span class="tl-amt">$30,000</span></div></div>
       <div class="tl-item"><div class="tl-date">2024/12/29</div><div class="tl-content"><strong>陳德金（小舅）</strong> · 現金 <span class="tl-amt">$33,000</span> ✓ 結清</div></div>
-      <div class="tl-item"><div class="tl-date">2025/04/11</div><div class="tl-content"><strong>彭瑞良（泥作）</strong> · 轉帳 <span class="tl-amt">$100,000</span></div></div>
-      <div class="tl-item"><div class="tl-date">2025/06/27</div><div class="tl-content"><strong>李育堂（打石）</strong> · 現金 <span class="tl-amt">$20,000</span> ✓ 結清</div></div>
-      <div class="tl-item"><div class="tl-date">2025/09/02</div><div class="tl-content"><strong>彭瑞良（泥作）</strong> · 轉帳 <span class="tl-amt">$100,000</span></div></div>
-      <div class="tl-item"><div class="tl-date">2026/01/14</div><div class="tl-content"><strong>李安煥（水電前）</strong> · 現金 <span class="tl-amt">$113,000</span> ✓ 結清</div></div>
-      <div class="tl-item"><div class="tl-date">2026/05/01</div><div class="tl-content"><strong>賴維權（水電）</strong> · 轉帳 <span class="tl-amt">$200,000</span></div></div>
-      <div class="tl-item"><div class="tl-date">2026/05/26</div><div class="tl-content"><strong>鋁門窗</strong> · 轉帳 <span class="tl-amt">$100,000</span></div></div>
-      <div class="tl-item"><div class="tl-date">2026/06/06</div><div class="tl-content"><strong>彭瑞良（泥作）</strong> · 轉帳 <span class="tl-amt">$150,000</span></div></div>
-      <div class="tl-item"><div class="tl-date">2026/06/30</div><div class="tl-content"><strong>鋁門窗</strong> · 轉帳 <span class="tl-amt">$100,000</span></div></div>
-      <div class="tl-item"><div class="tl-date">2026/07/30</div><div class="tl-content"><strong>聯合報系（建物執照登報）</strong> · 現金 <span class="tl-amt">$200</span></div></div>
-      <div class="tl-item"><div class="tl-date">2026/08/07</div><div class="tl-content"><strong>賴維權（水電）</strong> · 轉帳 <span class="tl-amt">$150,000</span></div></div>
-      <div class="tl-item"><div class="tl-date">2026/08/12</div><div class="tl-content"><strong>邱創貴（鐵工）</strong> · 轉帳 <span class="tl-amt">$200,000</span></div></div>
-      <div class="tl-item"><div class="tl-date">2026/10/04</div><div class="tl-content"><strong>彭瑞良（泥作）</strong> · 轉帳 <span class="tl-amt">$200,000</span></div></div>
+      <div class="tl-item"><div class="tl-date">2025/04/11</div><div class="tl-content"><strong>彭瑞良（泥作）</strong> · 轉帳 <span class="tl-amt">$100,000</span> 第一期</div></div>
+      <div class="tl-item"><div class="tl-date">2025/06/27</div><div class="tl-content"><strong>李育堂（打石）</strong> · 現金 <span class="tl-amt">$20,000</span>（打石累計 $50,000）</div></div>
+      <div class="tl-item"><div class="tl-date">2025/09/02</div><div class="tl-content"><strong>彭瑞良（泥作）</strong> · 轉帳 <span class="tl-amt">$100,000</span> 第二期</div></div>
+      <div class="tl-item"><div class="tl-date">2026/01/14</div><div class="tl-content"><strong>李安煥（水電）</strong> · 現金 <span class="tl-amt">$113,000</span> ✓ 結清</div></div>
+      <div class="tl-item"><div class="tl-date">2026/05/01</div><div class="tl-content"><strong>賴維權（水電）</strong> · 轉帳 <span class="tl-amt">$200,000</span> 第一期</div></div>
+      <div class="tl-item"><div class="tl-date">2026/05/12</div><div class="tl-content"><strong>彭瑞良（泥作）</strong> · 轉帳 <span class="tl-amt">$100,000</span> 第三期</div></div>
+      <div class="tl-item"><div class="tl-date">2026/05/26</div><div class="tl-content"><strong>鋁門窗</strong> · 轉帳 <span class="tl-amt">$100,000</span> 第一期</div></div>
+      <div class="tl-item"><div class="tl-date">2026/06/30</div><div class="tl-content"><strong>鋁門窗</strong> · 轉帳 <span class="tl-amt">$100,000</span> 材料款</div></div>
+      <div class="tl-item"><div class="tl-date">2026/08/07</div><div class="tl-content"><strong>賴維權（水電）</strong> · 轉帳 <span class="tl-amt">$150,000</span> 第二期</div></div>
+      <div class="tl-item"><div class="tl-date">2026/08/12</div><div class="tl-content"><strong>邱創貴（鐵工）</strong> · 轉帳 <span class="tl-amt">$200,000</span> 頭期款</div></div>
       <div class="tl-item"><div class="tl-date">2026/09/27</div><div class="tl-content"><strong>邱創貴（鐵工）</strong> · 轉帳 <span class="tl-amt">$100,000</span> 外牆鷹架頭期款</div></div>
-      <div class="tl-item"><div class="tl-date">2026/10/20</div><div class="tl-content"><strong>賴維權（水電）</strong> · 天然氣管路復歸完成 <span class="tl-amt">$8,000</span> ✓ 已付</div></div>
-      <div class="tl-item"><div class="tl-date">2026/10/28</div><div class="tl-content"><strong>邱創貴（鐵工）</strong> · 轉帳 <span class="tl-amt">$200,000</span> 工程款</div></div>
-      <div class="tl-item"><div class="tl-date">2026/11/11</div><div class="tl-content"><strong>賴維權（水電）</strong> · 轉帳 <span class="tl-amt">$12,000</span> 新增第2顆電錶（補足稅金）</div></div>
-      <div class="tl-item"><div class="tl-date">2026/11/13</div><div class="tl-content"><strong>李育堂（打石）</strong> · 轉帳 <span class="tl-amt">$70,000</span> ✓ 結清（19:10）</div></div>
+      <div class="tl-item"><div class="tl-date">2026/11/13</div><div class="tl-content"><strong>李育堂（打石）</strong> · 轉帳 <span class="tl-amt">$70,000</span> ✓ 結清</div></div>
+      <div class="tl-item"><div class="tl-date">2026/11/25</div><div class="tl-content"><strong>邱創貴（鐵工）</strong> · 轉帳 <span class="tl-amt">$200,000</span> 16 窗加包鐵皮</div></div>
+      <div class="tl-item"><div class="tl-date">2026/12/01</div><div class="tl-content"><strong>彭瑞良（泥作）</strong> · 轉帳 <span class="tl-amt">$100,000</span> 第四期</div></div>
       <div class="tl-item"><div class="tl-date">2026/12/01</div><div class="tl-content"><strong>邱創貴（鐵工）</strong> · 轉帳 <span class="tl-amt">$50,000</span></div></div>
-      <div class="tl-item"><div class="tl-date">2026/12/01</div><div class="tl-content"><strong>彭瑞良（泥作）</strong> · 轉帳 <span class="tl-amt">$100,000</span></div></div>
     </div>
   </div>
 
-  <!-- Chart 3: 月度付款 -->
+  <!-- Chart 3: 月度累計 -->
   <div class="section">
     <h2>📈 付款走勢（累計）</h2>
     <div class="chart-wrap"><canvas id="chartLine"></canvas></div>
   </div>
 
+  <!-- 待付提醒 -->
+  <div class="alert warn">
+    <div class="alert-icon">⚠️</div>
+    <div class="alert-text">
+      <strong>待付淨額 $142,040</strong> — 鐵工尾款 $15,400（餘款於鐵門處理後支付）＋水電(賴) $53,500＋鋁門窗 $98,190。
+      泥作已超付 $25,050（已付 $400,000 ＞ 估價 $374,950）。
+    </div>
+  </div>
+
   <div class="footer">
-    正展路22號修繕工程 · 資料整理 2026/10/25<br>
-    📋 泥作估價單 4 張（$676,120）· 付款 19 筆（$1,954,200 含天然氣復歸 $8,000）
+    正展路22號修繕工程 · 資料來源：各廠商估價單 · 最後更新 2026/12/01<br>
+    📋 付款 17 筆（$1,766,000）· 待付 $142,040
   </div>
 </div>
 
 <script>
-
 // Vendor tabs
 function showVendor(id, btn) {
-  document.querySelectorAll('.vendor-panel').forEach(p => p.classList.remove('active'));
-  document.querySelectorAll('.vendor-tab').forEach(t => t.classList.remove('active'));
+  document.querySelectorAll('.vendor-panel').forEach(function(p) { p.classList.remove('active'); });
+  document.querySelectorAll('.vendor-tab').forEach(function(t) { t.classList.remove('active'); });
   document.getElementById('tab-' + id).classList.add('active');
   btn.classList.add('active');
 }
@@ -665,14 +527,14 @@ function toggleDetails(id) {
   document.getElementById(id).classList.toggle('show');
 }
 
-// Chart 1: Pie
+// Chart 1: 費用占比 (doughnut)
 new Chart(document.getElementById('chartPie'), {
   type: 'doughnut',
   data: {
-    labels: ['泥作 $826,120', '鐵工 $604,600', '水電(賴) $423,500', '鋁門窗 $298,190', '打石(李) $120,000', '水電(李) $113,000'],
+    labels: ['泥作 $374,950', '鐵工 $565,400', '水電(賴) $403,500', '鋁門窗 $298,190', '打石 $120,000', '水電(李) $113,000', '小舅 $33,000'],
     datasets: [{
-      data: [826120, 604600, 423500, 298190, 120000, 113000],
-      backgroundColor: ['#5b8def', '#f2994a', '#27ae60', '#9b59b6', '#e67e22', '#1abc9c'],
+      data: [374950, 565400, 403500, 298190, 120000, 113000, 33000],
+      backgroundColor: ['#5b8def', '#f2994a', '#27ae60', '#9b59b6', '#e67e22', '#1abc9c', '#a0aec0'],
       borderWidth: 3, borderColor: '#fff', hoverOffset: 8
     }]
   },
@@ -683,8 +545,8 @@ new Chart(document.getElementById('chartPie'), {
       tooltip: {
         callbacks: {
           label: function(ctx) {
-            let total = ctx.dataset.data.reduce((a,b) => a+b, 0);
-            let pct = (ctx.parsed / total * 100).toFixed(1);
+            var total = ctx.dataset.data.reduce(function(a,b) { return a+b; }, 0);
+            var pct = (ctx.parsed / total * 100).toFixed(1);
             return ctx.label + ' → ' + pct + '%';
           }
         }
@@ -693,16 +555,14 @@ new Chart(document.getElementById('chartPie'), {
   }
 });
 
-// Chart 2: Bar
+// Chart 2: 各廠商付款進度 (stacked bar)
 new Chart(document.getElementById('chartBar'), {
   type: 'bar',
   data: {
     labels: ['泥作\n(彭瑞良)', '鐵工\n(邱創貴)', '水電\n(賴維權)', '鋁門窗', '水電\n(李安煥)', '打石\n(李育堂)', '小舅\n(陳德金)'],
-    datasets: datasets: [
-      { label: '已付款', data: [500000, 505000, 370000, 200000, 113000, 120000, 33000], backgroundColor: '#48bb78', borderRadius: 6 },
-      { label: '待付款', data: [176120, 60400, 53500, 98190, 0, 0, 0], backgroundColor: '#f6ad55', borderRadius: 6 }
-    ], backgroundColor: '#48bb78', borderRadius: 6 },
-      O6120, 60400, 53500, 98190, 0, 0, 0], backgroundColor: '#f6ad55', borderRadius: 6 }
+    datasets: [
+      { label: '已付款', data: [400000, 550000, 350000, 200000, 113000, 120000, 33000], backgroundColor: '#48bb78', borderRadius: 6 },
+      { label: '待付款', data: [0, 15400, 53500, 98190, 0, 0, 0], backgroundColor: '#f6ad55', borderRadius: 6 }
     ]
   },
   options: {
@@ -711,18 +571,24 @@ new Chart(document.getElementById('chartBar'), {
       x: { stacked: true, ticks: { font: { size: 11 } } },
       y: {
         stacked: true,
-        ticks: { callback: v => '$' + (v/10000) + '萬', font: { size: 11 } }
+        ticks: { callback: function(v) { return '$' + (v/10000) + '萬'; }, font: { size: 11 } }
       }
     },
     plugins: {
       legend: { position: 'bottom' },
-      tooltip: { callbacks: { label: ctx => ctx.dataset.label + ': $' + ctx.parsed.y.toLocaleString() } }
+      tooltip: { callbacks: { label: function(ctx) { return ctx.dataset.label + ': $' + ctx.parsed.y.toLocaleString(); } } }
     }
   }
 });
 
-// Chart 3: Line (cumulative)
-X000, 63000, 163000, 183000, 283000, 396000, 696000, 946000, 1296200, 1396200, 1804200, 1886200, 2036200],
+// Chart 3: 累計走勢 (line)
+new Chart(document.getElementById('chartLine'), {
+  type: 'line',
+  data: {
+    labels: ['2024/08', '2024/12', '2025/04', '2025/06', '2025/09', '2026/01', '2026/05', '2026/06', '2026/08', '2026/09', '2026/11', '2026/12'],
+    datasets: [{
+      label: '累計已付',
+      data: [30000, 63000, 163000, 183000, 283000, 396000, 796000, 896000, 1246000, 1346000, 1616000, 1766000],
       borderColor: '#4299e1', backgroundColor: 'rgba(66,153,225,0.1)',
       fill: true, tension: 0.3, pointRadius: 5, pointBackgroundColor: '#4299e1',
       borderWidth: 3
@@ -731,11 +597,11 @@ X000, 63000, 163000, 183000, 283000, 396000, 696000, 946000, 1296200, 1396200, 1
   options: {
     responsive: true, maintainAspectRatio: true,
     scales: {
-      y: { ticks: { callback: v => '$' + (v/10000).toFixed(0) + '萬', font: { size: 11 } } }
+      y: { ticks: { callback: function(v) { return '$' + (v/10000).toFixed(0) + '萬'; }, font: { size: 11 } } }
     },
     plugins: {
       legend: { display: false },
-      tooltip: { callbacks: { label: ctx => '累計: $' + ctx.parsed.y.toLocaleString() } }
+      tooltip: { callbacks: { label: function(ctx) { return '累計: $' + ctx.parsed.y.toLocaleString(); } } }
     }
   }
 });
