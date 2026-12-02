@@ -698,8 +698,10 @@ new Chart(document.getElementById('chartBar'), {
   type: 'bar',
   data: {
     labels: ['泥作\n(彭瑞良)', '鐵工\n(邱創貴)', '水電\n(賴維權)', '鋁門窗', '水電\n(李安煥)', '打石\n(李育堂)', '小舅\n(陳德金)'],
-    datasets: [
-      h0000, 505000, 370000, 200000, 113000, 120000, 33000], backgroundColor: '#48bb78', borderRadius: 6 },
+    datasets: datasets: [
+      { label: '已付款', data: [500000, 505000, 370000, 200000, 113000, 120000, 33000], backgroundColor: '#48bb78', borderRadius: 6 },
+      { label: '待付款', data: [176120, 60400, 53500, 98190, 0, 0, 0], backgroundColor: '#f6ad55', borderRadius: 6 }
+    ], backgroundColor: '#48bb78', borderRadius: 6 },
       O6120, 60400, 53500, 98190, 0, 0, 0], backgroundColor: '#f6ad55', borderRadius: 6 }
     ]
   },
