@@ -133,7 +133,7 @@
   <!-- Header -->
   <div class="header">
     <h1>🏠 正展路22號 修繕報告</h1>
-    <div class="date">最後更新：2026/12/01（泥作 $100,000、鐵工 $50,000；全案已付 $2,316,000）</div>
+    <div class="date">最後更新：2026/12/04（泥作再轉帳 $100,000；全案已付 $2,416,000）</div>
     <div class="badge">📋 泥作/鐵工/水電/鋁門窗/打石 明細分頁檢視</div>
   </div>
 
@@ -148,14 +148,14 @@
     <div class="card green">
       <div class="icon">✅</div>
       <div class="label">已付款</div>
-      <div class="value">$2,316,000</div>
-      <div class="sub">19 筆付款（含 12/01 轉帳 $150,000）</div>
+      <div class="value">$2,416,000</div>
+      <div class="sub">20 筆付款（含 12/04 轉帳 $100,000）</div>
     </div>
     <div class="card orange">
       <div class="icon">⏳</div>
       <div class="label">待付款</div>
-      <div class="value">$343,090</div>
-      <div class="sub">泥作 $176,000＋鐵工 $15,400＋水電(賴) $53,500＋鋁門窗 $98,190</div>
+      <div class="value">$243,090</div>
+      <div class="sub">泥作 $76,000＋鐵工 $15,400＋水電(賴) $53,500＋鋁門窗 $98,190</div>
     </div>
   </div>
 
@@ -421,7 +421,6 @@
       <div class="tl-item"><div class="tl-date">2025/09/02</div><div class="tl-content"><strong>彭瑞良（泥作）</strong> · 轉帳 <span class="tl-amt">$100,000</span> 第二期</div></div>
       <div class="tl-item"><div class="tl-date">2026/01/14</div><div class="tl-content"><strong>李安煥（水電）</strong> · 現金 <span class="tl-amt">$113,000</span> ✓ 結清</div></div>
       <div class="tl-item"><div class="tl-date">2026/05/01</div><div class="tl-content"><strong>賴維權（水電）</strong> · 轉帳 <span class="tl-amt">$200,000</span> 第一期</div></div>
-      <div class="tl-item"><div class="tl-date">2025/09/02</div><div class="tl-content"><strong>彭瑞良（泥作）</strong> · 轉帳 <span class="tl-amt">$100,000</span> 第二期</div></div>
       <div class="tl-item"><div class="tl-date">2026/05/26</div><div class="tl-content"><strong>鋁門窗</strong> · 轉帳 <span class="tl-amt">$100,000</span> 第一期</div></div>
       <div class="tl-item"><div class="tl-date">2026/06/06</div><div class="tl-content"><strong>彭瑞良（泥作）</strong> · 轉帳 <span class="tl-amt">$150,000</span> 頂樓防水追加工程（已付清）</div></div>
       <div class="tl-item"><div class="tl-date">2026/06/30</div><div class="tl-content"><strong>鋁門窗</strong> · 轉帳 <span class="tl-amt">$100,000</span> 材料款</div></div>
@@ -433,7 +432,9 @@
       <div class="tl-item"><div class="tl-date">2026/11/25</div><div class="tl-content"><strong>邱創貴（鐵工）</strong> · 轉帳 <span class="tl-amt">$200,000</span> 16 窗加包鐵皮</div></div>
       <div class="tl-item"><div class="tl-date">2026/12/01</div><div class="tl-content"><strong>彭瑞良（泥作）</strong> · 轉帳 <span class="tl-amt">$100,000</span> 第四期</div></div>
       <div class="tl-item"><div class="tl-date">2026/12/01</div><div class="tl-content"><strong>邱創貴（鐵工）</strong> · 轉帳 <span class="tl-amt">$50,000</span></div></div>
+      <div class="tl-item"><div class="tl-date">2026/12/04</div><div class="tl-content"><strong>彭瑞良（泥作）</strong> · 轉帳 <span class="tl-amt">$100,000</span> 第五期</div></div>
     </div>
+  </div>
   </div>
   </div>
 
@@ -511,8 +512,8 @@ new Chart(document.getElementById('chartBar'), {
   data: {
     labels: ['泥作\n(彭瑞良)', '鐵工\n(邱創貴)', '水電\n(賴維權)', '鋁門窗', '水電\n(李安煥)', '打石\n(李育堂)', '小舅\n(陳德金)'],
     datasets: [
-      { label: '已付款', data: [650000, 550000, 350000, 200000, 113000, 120000, 33000], backgroundColor: '#48bb78', borderRadius: 6 },
-      { label: '待付款', data: [176000, 15400, 53500, 98190, 0, 0, 0], backgroundColor: '#f6ad55', borderRadius: 6 }
+      { label: '已付款', data: [750000, 550000, 350000, 200000, 113000, 120000, 33000], backgroundColor: '#48bb78', borderRadius: 6 },
+      { label: '待付款', data: [76000, 15400, 53500, 98190, 0, 0, 0], backgroundColor: '#f6ad55', borderRadius: 6 }
     ]
   },
   options: {
@@ -538,7 +539,7 @@ new Chart(document.getElementById('chartLine'), {
     labels: ['2024/08', '2024/12', '2025/04', '2025/06', '2025/09', '2026/01', '2026/05', '2026/06', '2026/08', '2026/09', '2026/11', '2026/12'],
     datasets: [{
       label: '累計已付',
-      data: [30000, 63000, 163000, 183000, 283000, 396000, 796000, 1046000, 1396000, 1496000, 1696000, 2095100],
+      data: [30000, 63000, 163000, 183000, 283000, 396000, 796000, 1046000, 1396000, 1496000, 1696000, 2195100],
       borderColor: '#4299e1', backgroundColor: 'rgba(66,153,225,0.1)',
       fill: true, tension: 0.3, pointRadius: 5, pointBackgroundColor: '#4299e1',
       borderWidth: 3
