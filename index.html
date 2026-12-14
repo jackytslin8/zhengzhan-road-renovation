@@ -148,14 +148,14 @@
     <div class="card green">
       <div class="icon">✅</div>
       <div class="label">已付款</div>
-      <div class="value">$2,116,000</div>
+      <div class="value">$2,146,000</div>
       <div class="sub">19 筆付款（含 12/03 轉帳 $100,000）</div>
     </div>
     <div class="card orange">
       <div class="icon">⏳</div>
       <div class="label">待付款</div>
-      <div class="value">$254,590</div>
-      <div class="sub">泥作 $76,000＋鐵工 $30,400＋水電(賴) $50,000＋鋁門窗 $98,190</div>
+      <div class="value">$224,590</div>
+      <div class="sub">泥作 $76,000＋鐵工 $30,400＋水電(賴) $20,000＋鋁門窗 $98,190</div>
     </div>
   </div>
 
@@ -277,14 +277,14 @@
 
     <!-- 水電（賴） -->
     <div class="vendor-panel" id="tab-elec-lai">
-      <div class="sum-line"><span>🔌 水電（賴維權）</span><span>估價 <b>$400,000</b> · 已付 <b style="color:#27ae60">$350,000</b> · 待付 <b style="color:#e67e22">$50,000</b>（87.5%）</span></div>
+      <div class="sum-line"><span>🔌 水電（賴維權）</span><span>估價 <b>$400,000</b> · 已付 <b style="color:#27ae60">$380,000</b> · 待付 <b style="color:#e67e22">$20,000</b>（95%）</span></div>
       <div class="est-grid">
         <div class="est-card" style="border-color:#f6ad55; background:#fffaf0;">
-          <div class="tag partial">🟢 已付 $350,000</div>
+          <div class="tag partial">🟢 已付 $380,000</div>
           <div class="name">全室水電工程（含全戶水電）</div>
-          <div class="desc">兩期付款：5/1 $200,000、8/7 $150,000</div>
+          <div class="desc">三期付款：5/1 $200,000、8/7 $150,000、12/14 $30,000</div>
           <div class="amount" style="color:#2c3e50;">$400,000</div>
-          <div class="meta">待付 $50,000</div>
+          <div class="meta">待付 $20,000</div>
         </div>
       </div>
       <button class="details-toggle" onclick="toggleDetails('elec-lai')">📋 展開/收起 水電(賴)完整明細</button>
@@ -319,8 +319,8 @@
           <table class="detail">
             <tr><th>項目</th><th>金額</th></tr>
             <tr class="total"><td>估價總額（含全戶水電）</td><td>$400,000</td></tr>
-            <tr><td>已付款</td><td style="color:#27ae60; font-weight:700">$350,000</td></tr>
-            <tr class="total"><td>待付款</td><td style="color:#e67e22; font-weight:700">$50,000</td></tr>
+            <tr><td>已付款</td><td style="color:#27ae60; font-weight:700">$380,000</td></tr>
+            <tr class="total"><td>待付款</td><td style="color:#e67e22; font-weight:700">$20,000</td></tr>
           </table>
         </div>
         <div class="detail-block">
@@ -329,7 +329,8 @@
             <tr><th>日期</th><th>金額</th><th>方式</th><th>備註</th></tr>
             <tr><td>2026/05/01</td><td>$200,000</td><td>轉帳</td><td>第一期款</td></tr>
             <tr><td>2026/08/07</td><td>$150,000</td><td>轉帳</td><td>第二期款</td></tr>
-            <tr class="total"><td colspan="2">已付合計</td><td>$350,000</td><td>待付 $50,000</td></tr>
+            <tr><td>2026/12/14</td><td>$30,000</td><td>轉帳</td><td>第三期款</td></tr>
+            <tr class="total"><td colspan="2">已付合計</td><td>$380,000</td><td>待付 $20,000</td></tr>
           </table>
         </div>
       </div>
@@ -461,6 +462,7 @@
       <div class="tl-item"><div class="tl-date">2026/12/01</div><div class="tl-content"><strong>邱創貴（鐵工）</strong> · 轉帳 <span class="tl-amt">$50,000</span></div></div>
       <div class="tl-item"><div class="tl-date">2026/12/03</div><div class="tl-content"><strong>彭瑞良（泥作）</strong> · 轉帳 <span class="tl-amt">$100,000</span> 第五期</div></div>
       <div class="tl-item"><div class="tl-date">2026/12/13</div><div class="tl-content"><strong>邱創貴（鐵工）</strong> · 追加估價 <span class="tl-amt">$15,000</span> 鐵捲門馬達（東元 300kg 含工）＋小鐵門拉門鎖頭</div></div>
+      <div class="tl-item"><div class="tl-date">2026/12/14</div><div class="tl-content"><strong>賴維權（水電）</strong> · 轉帳 <span class="tl-amt">$30,000</span> 第三期款</div></div>
     </div>
   </div>
   </div>
@@ -510,9 +512,9 @@ function toggleDetails(id) {
 new Chart(document.getElementById('chartPie'), {
   type: 'doughnut',
   data: {
-    labels: ['泥作 $76,000', '鋁門窗 $98,190', '水電(賴) $50,000', '鐵工 $30,400'],
+    labels: ['泥作 $76,000', '鋁門窗 $98,190', '水電(賴) $20,000', '鐵工 $30,400'],
     datasets: [{
-      data: [76000,98190,50000,30400],
+      data: [76000,98190,20000,30400],
       backgroundColor: ['#e67e22', '#9b59b6', '#27ae60', '#f2994a'],
       borderWidth: 3, borderColor: '#fff', hoverOffset: 8
     }]
@@ -540,8 +542,8 @@ new Chart(document.getElementById('chartBar'), {
   data: {
     labels: ['泥作\n(彭瑞良)', '鐵工\n(邱創貴)', '水電\n(賴維權)', '鋁門窗', '水電\n(李安煥)', '打石\n(李育堂)', '小舅\n(陳德金)'],
     datasets: [
-      { label: '已付款', data: [750000, 550000, 350000, 200000, 113000, 120000, 33000], backgroundColor: '#48bb78', borderRadius: 6 },
-      { label: '待付款', data: [76000, 30400, 50000, 98190, 0, 0, 0], backgroundColor: '#f6ad55', borderRadius: 6 }
+      { label: '已付款', data: [750000, 550000, 380000, 200000, 113000, 120000, 33000], backgroundColor: '#48bb78', borderRadius: 6 },
+      { label: '待付款', data: [76000, 30400, 20000, 98190, 0, 0, 0], backgroundColor: '#f6ad55', borderRadius: 6 }
     ]
   },
   options: {
